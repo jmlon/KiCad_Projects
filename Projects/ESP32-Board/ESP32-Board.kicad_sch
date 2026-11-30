@@ -1121,100 +1121,880 @@
 		)
 	)
 	(junction
-		(at 185.42 57.15)
+		(at 250.19 127)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "00385919-1c8a-418d-9a97-67247024c3d9")
+		(uuid "00d4d432-76ae-417d-9c37-5a9d17e32909")
 	)
 	(junction
-		(at 182.88 57.15)
+		(at 271.78 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "05ee7175-eeaf-4ece-9469-151361a932fe")
+		(uuid "02eab54d-e3d6-4e21-a44b-f6dd545a8877")
 	)
 	(junction
-		(at 168.91 54.61)
+		(at 30.48 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2aa3d549-aa61-4c31-a51a-a28c33eaa97d")
+		(uuid "03d2c832-e36a-43ca-8215-455ecfd1b6b9")
 	)
 	(junction
-		(at 173.99 54.61)
+		(at 245.11 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04adcc7c-9126-4458-b325-0941b7ddda53")
+	)
+	(junction
+		(at 250.19 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08019cb1-f324-49b0-ad9b-1c9a02fb1929")
+	)
+	(junction
+		(at 245.11 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09e57917-0467-4e36-9b2c-785830a88d19")
+	)
+	(junction
+		(at 275.59 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d6806e8-d084-47cc-b894-853f68536cbf")
+	)
+	(junction
+		(at 25.4 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11dd3758-4c3f-4647-bfd7-13f7c8c709e0")
+	)
+	(junction
+		(at 57.15 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "159bce50-d472-4d71-ac2c-78434936f9cc")
+	)
+	(junction
+		(at 27.94 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16c93279-4815-4091-ab6a-c4d4dabeaa9f")
+	)
+	(junction
+		(at 50.8 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1799f070-e050-490c-9877-205783eab2ec")
+	)
+	(junction
+		(at 25.4 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17a2bc3b-f62a-4233-b378-07896d03b98f")
+	)
+	(junction
+		(at 57.15 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "192f47e7-851c-42cc-999d-255cda415c72")
+	)
+	(junction
+		(at 245.11 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a7c0424-8877-4a96-a820-5818c4c52dfc")
+	)
+	(junction
+		(at 278.13 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ab46908-689f-4f9b-bc97-363638b0dc9c")
+	)
+	(junction
+		(at 55.88 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c0d1fe4-4f45-46a6-ab81-4eccf6928edd")
+	)
+	(junction
+		(at 27.94 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c71104f-8197-4daa-b7fb-759d310fecbb")
+	)
+	(junction
+		(at 52.07 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2127cbe0-8a23-4a8f-ab52-2874a7989907")
+	)
+	(junction
+		(at 278.13 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "224fc2f0-28aa-4bd1-8c76-ba9743e3aa42")
+	)
+	(junction
+		(at 53.34 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22af353b-cefe-43eb-9996-84dacb8a6553")
+	)
+	(junction
+		(at 274.32 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22e3401d-efce-434f-b291-4414e2b3f44d")
+	)
+	(junction
+		(at 275.59 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26550f5c-7669-487e-a4ff-e04af7f32f07")
+	)
+	(junction
+		(at 53.34 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "299aec46-9719-461d-9fbc-163b066b7704")
+	)
+	(junction
+		(at 273.05 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a6ef301-fa50-47b8-ba4b-2d45791f5140")
+	)
+	(junction
+		(at 30.48 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ba68b20-9f87-4a7c-ae3f-722c3a63ff9c")
+	)
+	(junction
+		(at 273.05 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2f0c562e-117a-421b-b742-96135ef4b80d")
 	)
 	(junction
-		(at 187.96 57.15)
+		(at 58.42 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "35fdc688-d17d-4f53-b88d-9e27f4d86f9c")
+		(uuid "2f5fdcf4-b93f-42a7-983d-87685b8ee6e2")
 	)
 	(junction
-		(at 204.47 59.69)
+		(at 55.88 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "57db56ce-5e96-4ff6-bf8f-0e3d8e4d419e")
+		(uuid "30f1f97f-7efe-40e7-8622-24cbc1b7beab")
 	)
 	(junction
-		(at 196.85 59.69)
+		(at 250.19 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6017a884-45e0-4012-b8c5-b88f92d0dbc3")
+		(uuid "32873d50-559a-4484-b602-f6e0bb84b429")
 	)
 	(junction
-		(at 176.53 54.61)
+		(at 273.05 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "328dfab3-c34d-46bc-ac3b-42451a83c1cb")
+	)
+	(junction
+		(at 275.59 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32e69f07-428b-496a-a387-2abfad769064")
+	)
+	(junction
+		(at 278.13 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34c06b0a-5fec-4567-9f61-0fdfcf6e38de")
+	)
+	(junction
+		(at 58.42 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39c4240d-075e-43b8-9b13-c5b21e55a41c")
+	)
+	(junction
+		(at 247.65 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d5e93f9-a7a6-4a49-a64e-79f096f53d3d")
+	)
+	(junction
+		(at 53.34 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4122e624-e915-4218-be9c-366f1a3d60f5")
+	)
+	(junction
+		(at 58.42 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41c9d1d1-011e-4546-936b-5a4435337a3d")
+	)
+	(junction
+		(at 58.42 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "427d406b-87cf-4d76-b696-eaf739d4dff7")
+	)
+	(junction
+		(at 58.42 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44a88a4f-78ea-48ad-8524-0f6e15f6bc4d")
+	)
+	(junction
+		(at 245.11 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4864a16e-3a63-4796-9728-eef825df7739")
+	)
+	(junction
+		(at 278.13 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cab1f7c-9083-4e08-ac20-827852f0cd39")
+	)
+	(junction
+		(at 27.94 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ead65f4-90cb-4d81-9ab1-1fec64f03c44")
+	)
+	(junction
+		(at 52.07 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55e28c8a-c162-4913-ad66-5e9f9d8fb667")
+	)
+	(junction
+		(at 275.59 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56f92e4b-3851-44cb-98b7-7e33122b48ff")
+	)
+	(junction
+		(at 273.05 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5736b653-f434-42d9-8a03-22666323adab")
+	)
+	(junction
+		(at 25.4 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "588be618-7087-4874-b662-787f79202cf5")
+	)
+	(junction
+		(at 245.11 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a534730-f733-420b-8728-a55eb5f53d34")
+	)
+	(junction
+		(at 54.61 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5dc23994-23c3-4e08-bc43-270ca791440a")
+	)
+	(junction
+		(at 53.34 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5fe2cc07-adf8-433d-ad94-36e3c8364f26")
+	)
+	(junction
+		(at 58.42 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60533e73-55b8-4208-ac5f-f9281e454b2f")
+	)
+	(junction
+		(at 276.86 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64632821-fe0a-4b19-874e-02c89f8839c5")
+	)
+	(junction
+		(at 271.78 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64b06a96-e311-4efe-b503-c7bdd2ba32ee")
+	)
+	(junction
+		(at 53.34 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6649cd2a-1fdc-4948-bc34-41cc6ce7fe33")
+	)
+	(junction
+		(at 275.59 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bce945a-8b5c-4046-a23c-966c9dc2ed7d")
+	)
+	(junction
+		(at 275.59 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72380bc1-e0e4-4dcb-a986-6df414c9e278")
 	)
 	(junction
-		(at 171.45 54.61)
+		(at 276.86 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7245a5fb-1570-4ed0-9ffd-ed212ee9cf96")
+	)
+	(junction
+		(at 55.88 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73004caf-a57e-4b8f-a583-450ae7323e95")
+	)
+	(junction
+		(at 275.59 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73703f2b-a250-483e-a5e5-cc0a4fc7a16b")
+	)
+	(junction
+		(at 247.65 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "759b281d-944e-4f6b-b51d-fa81e82e1f10")
+	)
+	(junction
+		(at 271.78 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76234131-ee4b-4e1d-beb3-ab0c8582adde")
+	)
+	(junction
+		(at 245.11 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7758e998-fa8c-4d8b-8235-9f43fd44828f")
+	)
+	(junction
+		(at 278.13 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79774c69-b1dc-4f72-8239-212e09b6d83d")
+	)
+	(junction
+		(at 273.05 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c666346-0f7b-4a82-a6d3-00c490aa1628")
+	)
+	(junction
+		(at 30.48 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7dfc4949-46f2-4620-a3f4-da33ac2bf2e3")
+	)
+	(junction
+		(at 278.13 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e2504d7-1a99-401f-891c-ef01f856a94e")
+	)
+	(junction
+		(at 58.42 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7eb59bb8-d5b9-4401-abe8-eb2226df4777")
+	)
+	(junction
+		(at 25.4 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ee34f47-147b-4b7a-90bd-fe613ab0babc")
+	)
+	(junction
+		(at 55.88 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80fe8da7-295e-4525-bfb7-8135c87a8309")
+	)
+	(junction
+		(at 27.94 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81ad2b3d-5b94-46b8-b4e1-4f250a126079")
+	)
+	(junction
+		(at 54.61 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81f02d3f-dd84-45dd-b2b2-4046104b082e")
+	)
+	(junction
+		(at 27.94 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "820427f8-1c4a-4584-975c-4719a3bb4cd0")
+	)
+	(junction
+		(at 278.13 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82c1cb0a-7e0e-4f4c-be70-ac64ccb7d74e")
+	)
+	(junction
+		(at 278.13 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8540f847-267c-4511-8f1b-234404093ad0")
+	)
+	(junction
+		(at 275.59 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "877436fa-928f-4949-bac0-6b8378a50a34")
+	)
+	(junction
+		(at 55.88 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a06ad52-32d0-4bbd-926a-4f6e61acb7d0")
+	)
+	(junction
+		(at 273.05 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d2e9e5a-4b63-4580-a74f-9ce045721900")
+	)
+	(junction
+		(at 274.32 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f501679-30f7-457a-9291-511a734e1d93")
+	)
+	(junction
+		(at 54.61 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f6470ac-fb0d-4da8-8599-ab0ce32f815e")
+	)
+	(junction
+		(at 273.05 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f95900b-9a94-425c-83bc-014fa5e0af66")
+	)
+	(junction
+		(at 270.51 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9015f2d1-7470-44e6-8c46-9d6c722854df")
 	)
 	(junction
-		(at 199.39 59.69)
+		(at 58.42 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "929bfc72-27e7-4a61-b55a-2236b3debdc6")
+		(uuid "91db913a-ea92-42c2-b321-980495256475")
 	)
 	(junction
-		(at 201.93 59.69)
+		(at 53.34 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b1df50b5-64d3-4231-ad60-8369a28ae397")
+		(uuid "94ca0b0b-8522-4a8c-a725-305ec648191e")
 	)
 	(junction
-		(at 190.5 57.15)
+		(at 273.05 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d7e45266-3903-41d3-bc41-f6ed9e088601")
+		(uuid "9562dfc1-408c-4224-81df-3496bb41ab38")
+	)
+	(junction
+		(at 55.88 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95eaf5e8-a0b6-4d41-8e45-c0f833450d41")
+	)
+	(junction
+		(at 274.32 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97e653b4-5748-4bd5-be84-0bdcc71d3016")
+	)
+	(junction
+		(at 53.34 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97f5dee0-cd79-40da-9432-b759d2c3e15f")
+	)
+	(junction
+		(at 53.34 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99235fac-3e18-4f03-b25b-bd8c4a9ec3c2")
+	)
+	(junction
+		(at 278.13 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99fe7a74-55ff-4753-8e8b-a03630e9673c")
+	)
+	(junction
+		(at 57.15 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9bce4663-117e-46b2-a8e4-5cff02c68ca2")
+	)
+	(junction
+		(at 273.05 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f0143fa-8d2a-4ceb-8167-564204465806")
+	)
+	(junction
+		(at 275.59 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a161e209-8213-4be6-aadb-bf5e3ec861d6")
+	)
+	(junction
+		(at 273.05 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2344450-85f6-44c3-af23-48c9d7ef77f0")
+	)
+	(junction
+		(at 53.34 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3710329-db3b-4767-a63d-558abec9dfa9")
+	)
+	(junction
+		(at 55.88 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7c323e9-369b-48c5-86d5-cfcd42c05284")
+	)
+	(junction
+		(at 58.42 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a911f898-551c-4f11-a95b-8361c6c99391")
+	)
+	(junction
+		(at 250.19 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a98ab68b-392d-451d-a4fe-69d79e7a7680")
+	)
+	(junction
+		(at 53.34 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a99b6251-b1e0-4b90-8367-d23fbc8b8161")
+	)
+	(junction
+		(at 58.42 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9feaccf-4412-4abf-b966-7bbc27f63ea7")
+	)
+	(junction
+		(at 53.34 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acefb281-2d4e-4526-90a8-59edd8223ad2")
+	)
+	(junction
+		(at 55.88 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1658faa-6e60-4bb4-99e7-d086b8f63904")
+	)
+	(junction
+		(at 55.88 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b44fb24c-7109-4096-9650-72c357140283")
+	)
+	(junction
+		(at 273.05 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b551105c-f3bc-4725-b828-6c9ef57d3b4a")
+	)
+	(junction
+		(at 55.88 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b60041c4-2ef1-4dd5-b889-0b53e5e74729")
+	)
+	(junction
+		(at 55.88 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4fa9c00-97ba-46fe-bd80-6e2be53a35bd")
+	)
+	(junction
+		(at 247.65 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c53c7358-15ad-498e-a9a2-e11f1faf3b31")
+	)
+	(junction
+		(at 53.34 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8cebe5a-2761-4443-ad30-fa83270c6c13")
+	)
+	(junction
+		(at 247.65 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cadcb52e-1a9a-455a-84e4-33877a8f818f")
+	)
+	(junction
+		(at 278.13 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "caee38d3-0dd3-458b-86d2-72baa3c64ff0")
+	)
+	(junction
+		(at 275.59 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc40bd81-5a49-4d4a-9120-fe0f0fd1f64e")
+	)
+	(junction
+		(at 247.65 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd07cac6-c697-42ac-8eb7-2e8167ed039b")
+	)
+	(junction
+		(at 247.65 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd245f5b-5252-45ed-9a1c-4a27ce6be669")
+	)
+	(junction
+		(at 25.4 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d562cc8b-147a-41bb-9efc-09c8fe51be0e")
+	)
+	(junction
+		(at 58.42 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6541b5e-1bd1-4c12-9969-f2672372f044")
+	)
+	(junction
+		(at 27.94 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d85940e9-da5c-42ec-8cec-39e491d27679")
+	)
+	(junction
+		(at 53.34 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da9c7f78-833a-4191-bee7-799d5ae131e6")
+	)
+	(junction
+		(at 30.48 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dccb58cd-8418-46ea-bbac-218e72c0934a")
+	)
+	(junction
+		(at 275.59 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df18df88-3881-49ef-976e-a6aa5dd136fb")
+	)
+	(junction
+		(at 250.19 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e306cb67-c603-4589-83ed-10d1745d3653")
+	)
+	(junction
+		(at 276.86 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e431bd84-699a-45b3-8319-115d0b7de33b")
+	)
+	(junction
+		(at 278.13 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e521287f-d7dd-4e8d-9534-a7148dca0ebf")
+	)
+	(junction
+		(at 30.48 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8375e88-a2b4-406e-847f-c822e8c35970")
+	)
+	(junction
+		(at 52.07 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec319f7c-0084-43e9-8dca-6784663856c6")
+	)
+	(junction
+		(at 278.13 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "edc71e98-9443-4931-9fd1-9b96d9931c70")
+	)
+	(junction
+		(at 58.42 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef4f2dec-f6dd-4e38-8466-058a408835dd")
+	)
+	(junction
+		(at 275.59 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1205491-cfb8-4933-95b0-8ebf3862f457")
+	)
+	(junction
+		(at 55.88 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f12e4638-47fe-4f49-a091-c2cdd5835903")
+	)
+	(junction
+		(at 273.05 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1f33ead-795c-497d-8073-059aca6ee4f1")
+	)
+	(junction
+		(at 55.88 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3a6c001-3b9f-42e2-8e38-66e592aa3279")
+	)
+	(junction
+		(at 275.59 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7e5b706-06a5-466f-9515-915968858601")
+	)
+	(junction
+		(at 30.48 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb5fb5d2-e35f-41a2-a80c-42a236ae9b0a")
+	)
+	(junction
+		(at 273.05 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc0faeb6-f15f-4ac9-893d-d07e4fe4c569")
+	)
+	(junction
+		(at 250.19 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc6dd5df-ed0d-4d43-a55f-8fca49e90c1b")
+	)
+	(junction
+		(at 25.4 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff7499e5-2858-4bf7-96da-c7c69c453bac")
 	)
 	(wire
 		(pts
-			(xy 204.47 59.69) (xy 207.01 59.69)
+			(xy 53.34 132.08) (xy 55.88 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00320750-38e5-4b48-ab47-3b768841a647")
+		(uuid "04b9fe86-5164-4d39-92fb-40a17f6b38ec")
 	)
 	(wire
 		(pts
-			(xy 199.39 59.69) (xy 201.93 59.69)
+			(xy 273.05 106.68) (xy 275.59 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "11e9830a-d9e3-4ed2-bddf-e80ccfffa184")
+		(uuid "06570618-bfbb-4431-83e2-8a6fd5259b80")
 	)
 	(wire
 		(pts
-			(xy 168.91 54.61) (xy 171.45 54.61)
+			(xy 275.59 162.56) (xy 278.13 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07df3115-debd-4474-8db7-b4f17ebf59fc")
+	)
+	(wire
+		(pts
+			(xy 247.65 135.89) (xy 250.19 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a2b6592-32cb-4089-8947-73cfc5b7a323")
+	)
+	(wire
+		(pts
+			(xy 275.59 71.12) (xy 278.13 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e4931b3-5492-4855-85bc-fdbc19c688b8")
+	)
+	(wire
+		(pts
+			(xy 275.59 153.67) (xy 278.13 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "102caa94-820f-448e-a631-afdf77e51d1a")
+	)
+	(wire
+		(pts
+			(xy 50.8 158.75) (xy 53.34 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1055d05f-9dcc-4bcb-acb2-022bdc80eddd")
+	)
+	(wire
+		(pts
+			(xy 25.4 132.08) (xy 27.94 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14203db3-7b56-4f8a-8e4c-99d8e2d1a156")
+	)
+	(wire
+		(pts
+			(xy 267.97 25.4) (xy 270.51 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1224,7 +2004,207 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 54.61) (xy 176.53 54.61)
+			(xy 245.11 162.56) (xy 247.65 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1513969d-a999-49d5-9c91-c89cef8678d5")
+	)
+	(wire
+		(pts
+			(xy 58.42 140.97) (xy 60.96 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1741940c-2e1c-451a-8aa0-5912e4b11a94")
+	)
+	(wire
+		(pts
+			(xy 273.05 162.56) (xy 275.59 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17df8072-aa52-4a74-b2b0-3cbed6beec24")
+	)
+	(wire
+		(pts
+			(xy 25.4 158.75) (xy 27.94 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "185ff0cd-603b-4eb1-9ec9-0f6f78ef2840")
+	)
+	(wire
+		(pts
+			(xy 50.8 85.09) (xy 53.34 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18ce46ea-8cce-4c59-aa27-2901e2c501f2")
+	)
+	(wire
+		(pts
+			(xy 273.05 71.12) (xy 275.59 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a735c61-ce98-4c57-8ab9-1fea56b000f4")
+	)
+	(wire
+		(pts
+			(xy 271.78 35.56) (xy 274.32 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c788c41-913f-453f-b111-2ca959ff39fe")
+	)
+	(wire
+		(pts
+			(xy 270.51 88.9) (xy 273.05 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c796840-933f-454c-b5ce-e20c9bf8beac")
+	)
+	(wire
+		(pts
+			(xy 25.4 149.86) (xy 27.94 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d1c6b17-bab8-4a94-b7df-8fce3e1ab1e9")
+	)
+	(wire
+		(pts
+			(xy 53.34 149.86) (xy 55.88 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e826839-b3a3-4def-b844-97e8cabd9973")
+	)
+	(wire
+		(pts
+			(xy 50.8 111.76) (xy 53.34 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f40e58e-6d9b-44e2-b5f7-935669c7f2e2")
+	)
+	(wire
+		(pts
+			(xy 274.32 44.45) (xy 276.86 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f4c1d97-e261-4dcc-a2c4-c1cb032df6f6")
+	)
+	(wire
+		(pts
+			(xy 55.88 140.97) (xy 58.42 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f9d45b7-3996-4457-8b71-5a5e560f22e5")
+	)
+	(wire
+		(pts
+			(xy 278.13 144.78) (xy 280.67 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2037cda5-0166-45ed-b8de-42a296cac20e")
+	)
+	(wire
+		(pts
+			(xy 275.59 144.78) (xy 278.13 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ae7e17-6729-437f-87a0-fe18ecb78790")
+	)
+	(wire
+		(pts
+			(xy 30.48 158.75) (xy 33.02 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "218518f5-a8df-479c-ab61-8a9c97e3501a")
+	)
+	(wire
+		(pts
+			(xy 54.61 40.64) (xy 57.15 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21cc8a74-1a22-472f-a688-8b4232576272")
+	)
+	(wire
+		(pts
+			(xy 50.8 93.98) (xy 53.34 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "223047e4-9ee3-4781-ae89-1677e041b5c2")
+	)
+	(wire
+		(pts
+			(xy 52.07 40.64) (xy 54.61 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "249b3cfe-4a05-4e86-95f5-dbe2addc7286")
+	)
+	(wire
+		(pts
+			(xy 245.11 135.89) (xy 247.65 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "258995f7-3698-4e9e-9c79-8489058bf31c")
+	)
+	(wire
+		(pts
+			(xy 273.05 25.4) (xy 275.59 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1234,27 +2214,497 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 57.15) (xy 187.96 57.15)
+			(xy 50.8 149.86) (xy 53.34 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "662715b6-125e-4da3-873c-e5ea507db307")
+		(uuid "2951b2eb-244b-4c13-b215-056567f212c8")
 	)
 	(wire
 		(pts
-			(xy 158.75 59.69) (xy 196.85 59.69)
+			(xy 273.05 97.79) (xy 275.59 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6784d92e-3c59-4b49-983d-d554d193f11c")
+		(uuid "29b01509-a99d-4336-a5e2-3a01283d1e70")
 	)
 	(wire
 		(pts
-			(xy 171.45 54.61) (xy 173.99 54.61)
+			(xy 55.88 167.64) (xy 58.42 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f010248-2aab-48f3-94ec-b6a618b1e944")
+	)
+	(wire
+		(pts
+			(xy 55.88 149.86) (xy 58.42 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f0c56cd-aded-4ca0-b9d5-a0adecb99204")
+	)
+	(wire
+		(pts
+			(xy 22.86 167.64) (xy 25.4 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "334a7f26-545e-477f-82e0-ad2721d89a45")
+	)
+	(wire
+		(pts
+			(xy 30.48 123.19) (xy 33.02 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3494fbae-2525-40cd-b148-fec132b9af68")
+	)
+	(wire
+		(pts
+			(xy 55.88 102.87) (xy 58.42 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34bf87e3-57a9-4588-bd4d-7389d7ecfb46")
+	)
+	(wire
+		(pts
+			(xy 22.86 140.97) (xy 25.4 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37092f5f-d72e-4706-ac7a-b2abf2530312")
+	)
+	(wire
+		(pts
+			(xy 50.8 132.08) (xy 53.34 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3764118d-e1ce-4390-a7f6-c9c632cf4d01")
+	)
+	(wire
+		(pts
+			(xy 50.8 102.87) (xy 53.34 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39075095-3051-45ba-84d1-0b2c7ce4a145")
+	)
+	(wire
+		(pts
+			(xy 53.34 167.64) (xy 55.88 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c44f42a-2851-41e3-ac44-72fdb1a07d7c")
+	)
+	(wire
+		(pts
+			(xy 270.51 71.12) (xy 273.05 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3de84b67-f25a-414f-95b7-ea5f4a7761dc")
+	)
+	(wire
+		(pts
+			(xy 270.51 135.89) (xy 273.05 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e5dccda-84ed-4065-afbd-cbe5dd3d5784")
+	)
+	(wire
+		(pts
+			(xy 270.51 127) (xy 273.05 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40892727-5df1-4c85-bc9f-7eabab2cc4b1")
+	)
+	(wire
+		(pts
+			(xy 278.13 106.68) (xy 280.67 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "420c5b26-9b92-4591-9ee9-ea079b259a8e")
+	)
+	(wire
+		(pts
+			(xy 22.86 149.86) (xy 25.4 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44264ba2-5f73-470b-ae41-9df01ccd8e41")
+	)
+	(wire
+		(pts
+			(xy 247.65 144.78) (xy 250.19 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b94d265-cf9d-4013-9307-3b08f8565839")
+	)
+	(wire
+		(pts
+			(xy 54.61 49.53) (xy 57.15 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bc77566-7cb7-4fda-a44b-35d480dcbe07")
+	)
+	(wire
+		(pts
+			(xy 278.13 88.9) (xy 280.67 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52933494-e13e-47d8-bc8d-9d2dc298764a")
+	)
+	(wire
+		(pts
+			(xy 53.34 158.75) (xy 55.88 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53691122-335a-4fcb-aabb-04e79791e70a")
+	)
+	(wire
+		(pts
+			(xy 275.59 127) (xy 278.13 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5390bddb-6c64-415a-aacc-b39daba73933")
+	)
+	(wire
+		(pts
+			(xy 53.34 102.87) (xy 55.88 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "550660f1-8db5-4ca9-a13f-cc244874ec0e")
+	)
+	(wire
+		(pts
+			(xy 27.94 132.08) (xy 30.48 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574946ef-5c6f-4d52-abc9-a826dadcc0f7")
+	)
+	(wire
+		(pts
+			(xy 30.48 132.08) (xy 33.02 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574a3feb-006c-4e55-93db-0662bbbcb0f9")
+	)
+	(wire
+		(pts
+			(xy 269.24 44.45) (xy 271.78 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58a04fb9-619b-4c5a-9285-2b551d470137")
+	)
+	(wire
+		(pts
+			(xy 53.34 111.76) (xy 55.88 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d75cfc-d62e-442e-a48c-4fe587eeef6a")
+	)
+	(wire
+		(pts
+			(xy 245.11 118.11) (xy 247.65 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d7cc24-15ff-4c90-872f-f55010c808c3")
+	)
+	(wire
+		(pts
+			(xy 242.57 127) (xy 245.11 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aaf5fb8-e1cb-4609-90a7-d13230424ae9")
+	)
+	(wire
+		(pts
+			(xy 53.34 123.19) (xy 55.88 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5badb31e-5c8d-429a-95b3-a4258ef861e5")
+	)
+	(wire
+		(pts
+			(xy 278.13 162.56) (xy 280.67 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cb5495d-79ec-4b6a-b4ad-7ccb090e1df8")
+	)
+	(wire
+		(pts
+			(xy 269.24 53.34) (xy 271.78 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d13b180-887f-4473-a042-f2bd1cea2158")
+	)
+	(wire
+		(pts
+			(xy 58.42 123.19) (xy 60.96 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dbde270-ca87-4614-8ca7-5745667a1d51")
+	)
+	(wire
+		(pts
+			(xy 278.13 118.11) (xy 280.67 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dc3191c-f0a3-4ab9-932a-817df9ed3df5")
+	)
+	(wire
+		(pts
+			(xy 30.48 149.86) (xy 33.02 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5de3d87e-1345-4e49-9989-3ca245084547")
+	)
+	(wire
+		(pts
+			(xy 245.11 153.67) (xy 247.65 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6026a076-b4ad-44d4-be6a-b17b2e20928e")
+	)
+	(wire
+		(pts
+			(xy 52.07 49.53) (xy 54.61 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "624ce5fe-3c62-4b40-b2bb-182f09fd36cd")
+	)
+	(wire
+		(pts
+			(xy 250.19 127) (xy 252.73 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62ebf229-d2f7-4def-ba0c-bbde7ae21716")
+	)
+	(wire
+		(pts
+			(xy 27.94 140.97) (xy 30.48 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63374a19-d02e-48c7-bd3d-d571f2bdf682")
+	)
+	(wire
+		(pts
+			(xy 49.53 58.42) (xy 52.07 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "649e891b-490a-48e8-a615-d3d55b962092")
+	)
+	(wire
+		(pts
+			(xy 53.34 93.98) (xy 55.88 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "663343cb-35d1-4c0b-82fb-152086221a81")
+	)
+	(wire
+		(pts
+			(xy 58.42 158.75) (xy 60.96 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6740b55b-fd04-4021-89d4-4244dff5fe8c")
+	)
+	(wire
+		(pts
+			(xy 270.51 62.23) (xy 273.05 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "681e7f15-51d6-474e-9e3a-800e747230f0")
+	)
+	(wire
+		(pts
+			(xy 58.42 132.08) (xy 60.96 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "691b2704-dd76-4432-affc-6dda08ab3cde")
+	)
+	(wire
+		(pts
+			(xy 55.88 93.98) (xy 58.42 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d65d3c9-e4d6-46f0-9d8a-8112304796f1")
+	)
+	(wire
+		(pts
+			(xy 49.53 40.64) (xy 52.07 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f03437e-91cc-46c5-90f8-046d54a81057")
+	)
+	(wire
+		(pts
+			(xy 58.42 111.76) (xy 60.96 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f0d204c-3358-4899-ba61-b77564bfa6b7")
+	)
+	(wire
+		(pts
+			(xy 271.78 53.34) (xy 274.32 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fd8e8ad-1232-46d2-b266-68fc6dc3efdd")
+	)
+	(wire
+		(pts
+			(xy 53.34 30.48) (xy 55.88 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71072b09-af18-472d-bf3f-7acc98bef6df")
+	)
+	(wire
+		(pts
+			(xy 58.42 167.64) (xy 60.96 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "711a08fe-65c3-45b6-a5e2-692929e3d390")
+	)
+	(wire
+		(pts
+			(xy 270.51 25.4) (xy 273.05 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1264,7 +2714,57 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 54.61) (xy 179.07 54.61)
+			(xy 275.59 106.68) (xy 278.13 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7181d40e-b76a-4f20-8484-44b16a729c1f")
+	)
+	(wire
+		(pts
+			(xy 270.51 80.01) (xy 273.05 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "725d81da-7ece-4ed3-84eb-54114c86eb61")
+	)
+	(wire
+		(pts
+			(xy 250.19 118.11) (xy 252.73 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "732328c1-8ebb-43b7-a352-9267a872c19e")
+	)
+	(wire
+		(pts
+			(xy 22.86 132.08) (xy 25.4 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73d5c5f7-c183-437e-b2a3-db80f48d30c4")
+	)
+	(wire
+		(pts
+			(xy 250.19 162.56) (xy 252.73 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73f66075-64b6-4342-a307-c7d7216c769c")
+	)
+	(wire
+		(pts
+			(xy 275.59 25.4) (xy 278.13 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1274,73 +2774,4186 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 57.15) (xy 182.88 57.15)
+			(xy 30.48 167.64) (xy 33.02 167.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7b547115-f34f-4e67-992a-8f85feb51520")
+		(uuid "74e47ed0-4ca0-41ad-9b83-68cc017a1b0f")
 	)
 	(wire
 		(pts
-			(xy 187.96 57.15) (xy 190.5 57.15)
+			(xy 273.05 118.11) (xy 275.59 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8ebb0e92-f3a6-4153-9840-c9e16c316bb2")
+		(uuid "75455098-1e00-43f1-a3af-48dcfe4074fe")
 	)
 	(wire
 		(pts
-			(xy 190.5 57.15) (xy 193.04 57.15)
+			(xy 247.65 153.67) (xy 250.19 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98457896-0489-4dbc-8cf6-6e73a245c836")
+		(uuid "7b8f1c2a-8cc8-4a4d-b761-30e0899b35e2")
 	)
 	(wire
 		(pts
-			(xy 196.85 59.69) (xy 199.39 59.69)
+			(xy 53.34 76.2) (xy 55.88 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a7bbc16a-d787-4606-b6ed-a9c6c33a30e2")
+		(uuid "7bf6a56c-d231-4bb2-8869-dece03305413")
 	)
 	(wire
 		(pts
-			(xy 182.88 57.15) (xy 185.42 57.15)
+			(xy 273.05 80.01) (xy 275.59 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a9481796-06c3-4752-9250-f1c65bb6180b")
+		(uuid "7d9552d5-1bab-4ad0-950e-305e7e08a14c")
 	)
 	(wire
 		(pts
-			(xy 201.93 59.69) (xy 204.47 59.69)
+			(xy 270.51 97.79) (xy 273.05 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5b1a3b5-5349-495f-9c2b-4cfce2256edf")
+		(uuid "854c88be-b46a-4ca6-8292-ec49995e333c")
 	)
 	(wire
 		(pts
-			(xy 158.75 54.61) (xy 168.91 54.61)
+			(xy 50.8 30.48) (xy 53.34 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fa688e01-f5b3-4672-a01e-f20d7ed6b1dc")
+		(uuid "85d61540-a65d-4714-82c7-b219b468e2f9")
+	)
+	(wire
+		(pts
+			(xy 278.13 97.79) (xy 280.67 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85e2e4a7-cfcc-4aa9-b595-cb287aa55230")
+	)
+	(wire
+		(pts
+			(xy 247.65 118.11) (xy 250.19 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "860222a1-40d4-425e-882d-721f0c5ea3f3")
+	)
+	(wire
+		(pts
+			(xy 278.13 127) (xy 280.67 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86b0619f-b696-499c-a5d3-e59296549a37")
+	)
+	(wire
+		(pts
+			(xy 275.59 88.9) (xy 278.13 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8798e0d3-9cf6-41da-b68d-a064337c2972")
+	)
+	(wire
+		(pts
+			(xy 25.4 140.97) (xy 27.94 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b1bb9ba-8b94-4da9-b372-b177f3a7b2b2")
+	)
+	(wire
+		(pts
+			(xy 270.51 118.11) (xy 273.05 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e2268d2-1b56-45bc-ab29-e80d645b88bd")
+	)
+	(wire
+		(pts
+			(xy 50.8 140.97) (xy 53.34 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f60478a-11f6-4075-a6bd-678797b87844")
+	)
+	(wire
+		(pts
+			(xy 54.61 58.42) (xy 57.15 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "904d3b06-49c8-445c-9072-e7bda4e31dcc")
+	)
+	(wire
+		(pts
+			(xy 58.42 76.2) (xy 60.96 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "928313dd-0d49-45b3-8f17-fc6e3c22c6eb")
+	)
+	(wire
+		(pts
+			(xy 278.13 71.12) (xy 280.67 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93472c5d-3c53-4997-baed-c8ac3152e718")
+	)
+	(wire
+		(pts
+			(xy 242.57 153.67) (xy 245.11 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94a88575-2bea-4076-ad33-835852b38310")
+	)
+	(wire
+		(pts
+			(xy 55.88 123.19) (xy 58.42 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96435de3-a027-448a-806d-5d0a694aa67a")
+	)
+	(wire
+		(pts
+			(xy 58.42 85.09) (xy 60.96 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9adf59a9-399c-4803-a0ef-f3167c5544ab")
+	)
+	(wire
+		(pts
+			(xy 250.19 144.78) (xy 252.73 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c4eb5b2-f5fc-498c-b80d-8fc1ecce1fff")
+	)
+	(wire
+		(pts
+			(xy 275.59 62.23) (xy 278.13 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9de55ce1-6954-4e9e-ba3a-c974dcb38973")
+	)
+	(wire
+		(pts
+			(xy 58.42 67.31) (xy 60.96 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0a14ca3-b64e-4b68-b406-5dd99fb5ac1a")
+	)
+	(wire
+		(pts
+			(xy 247.65 127) (xy 250.19 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a13ea301-e6b3-44c4-aa4d-14d853200ee0")
+	)
+	(wire
+		(pts
+			(xy 27.94 158.75) (xy 30.48 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a146f5c5-f096-4d95-bf0c-7df24540098c")
+	)
+	(wire
+		(pts
+			(xy 27.94 123.19) (xy 30.48 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1a376a9-17ed-456f-bc9a-1b14a09fe519")
+	)
+	(wire
+		(pts
+			(xy 58.42 93.98) (xy 60.96 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a30da1e2-8975-4e8a-a92f-9c6618b89d2b")
+	)
+	(wire
+		(pts
+			(xy 274.32 53.34) (xy 276.86 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a50cdc6b-0e6c-46d8-aa50-62f2b4d5d492")
+	)
+	(wire
+		(pts
+			(xy 50.8 167.64) (xy 53.34 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6c5f2d6-8505-4af9-a026-666155a5a728")
+	)
+	(wire
+		(pts
+			(xy 57.15 58.42) (xy 59.69 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a757f44d-6f1b-438f-ab61-bb221ce11c4b")
+	)
+	(wire
+		(pts
+			(xy 48.26 30.48) (xy 50.8 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8c850c2-1287-422c-bc23-b9663fa3ac4c")
+	)
+	(wire
+		(pts
+			(xy 273.05 62.23) (xy 275.59 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9cce550-8c8b-4765-9c44-828f3bb639a3")
+	)
+	(wire
+		(pts
+			(xy 273.05 88.9) (xy 275.59 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab30a8ff-80a3-4f40-a1a0-3139e3f5dbb6")
+	)
+	(wire
+		(pts
+			(xy 22.86 158.75) (xy 25.4 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab337811-4275-4fa4-8dd4-9bb3bf12b50a")
+	)
+	(wire
+		(pts
+			(xy 270.51 162.56) (xy 273.05 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab8c1dd2-897f-40c2-adab-7b256822e781")
+	)
+	(wire
+		(pts
+			(xy 250.19 135.89) (xy 252.73 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac849aca-7291-4fce-bad7-bb7b1191e9b2")
+	)
+	(wire
+		(pts
+			(xy 55.88 111.76) (xy 58.42 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1f489f-b2b5-4c4a-84f7-cfbd890e710d")
+	)
+	(wire
+		(pts
+			(xy 278.13 153.67) (xy 280.67 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ade14540-30ff-46d4-a539-c8f9931fb334")
+	)
+	(wire
+		(pts
+			(xy 53.34 85.09) (xy 55.88 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afca593c-52c0-4d44-8ce9-ed418d927671")
+	)
+	(wire
+		(pts
+			(xy 55.88 67.31) (xy 58.42 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0711e43-5f40-4ebd-81e8-40b19b886901")
+	)
+	(wire
+		(pts
+			(xy 273.05 127) (xy 275.59 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b340abdf-dd1d-4ee7-8cea-a30429a9b26d")
+	)
+	(wire
+		(pts
+			(xy 247.65 162.56) (xy 250.19 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f95f23-ff54-4c30-9d8c-f5cb5f06d38b")
+	)
+	(wire
+		(pts
+			(xy 49.53 49.53) (xy 52.07 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5a99fc1-333a-4c3a-8d88-62b966f3d8ec")
+	)
+	(wire
+		(pts
+			(xy 58.42 102.87) (xy 60.96 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6713459-303c-4276-a225-8ae30698b7ad")
+	)
+	(wire
+		(pts
+			(xy 274.32 35.56) (xy 276.86 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8a415e9-1570-4e65-ad1e-ff630170cb97")
+	)
+	(wire
+		(pts
+			(xy 30.48 140.97) (xy 33.02 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9470b96-bc00-4a72-bc19-df71fde24b47")
+	)
+	(wire
+		(pts
+			(xy 242.57 135.89) (xy 245.11 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba661d82-bf99-4c70-8a85-ad37f20b72b6")
+	)
+	(wire
+		(pts
+			(xy 55.88 158.75) (xy 58.42 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbeccc51-42af-47fb-885d-357d46d8b740")
+	)
+	(wire
+		(pts
+			(xy 25.4 167.64) (xy 27.94 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd6ffc2b-bc57-4769-94cc-853b460a27b7")
+	)
+	(wire
+		(pts
+			(xy 53.34 67.31) (xy 55.88 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bde40217-1226-419c-9569-45ade5e3e796")
+	)
+	(wire
+		(pts
+			(xy 58.42 149.86) (xy 60.96 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be1802b6-18af-4959-a7b6-335993b7bab5")
+	)
+	(wire
+		(pts
+			(xy 55.88 76.2) (xy 58.42 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be19ae37-39a8-40a2-af59-bdebc28b2c8b")
+	)
+	(wire
+		(pts
+			(xy 52.07 58.42) (xy 54.61 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bed8f7ac-b270-4c62-b06f-d8f4e379c202")
+	)
+	(wire
+		(pts
+			(xy 22.86 123.19) (xy 25.4 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1691448-09e2-4ad8-a472-24958be77119")
+	)
+	(wire
+		(pts
+			(xy 275.59 118.11) (xy 278.13 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2209622-6efa-47bd-a9f0-9c3f3e287595")
+	)
+	(wire
+		(pts
+			(xy 50.8 123.19) (xy 53.34 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c235e3aa-e4c3-4145-9e5f-e55381b07448")
+	)
+	(wire
+		(pts
+			(xy 53.34 140.97) (xy 55.88 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2e84b1c-fdc5-4606-9666-046b87af64d9")
+	)
+	(wire
+		(pts
+			(xy 278.13 80.01) (xy 280.67 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b6de79-8ca9-4255-813f-76f3d8a83eff")
+	)
+	(wire
+		(pts
+			(xy 275.59 80.01) (xy 278.13 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c90d2776-801f-4b39-abca-704aeb2f79e8")
+	)
+	(wire
+		(pts
+			(xy 273.05 144.78) (xy 275.59 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cba05fae-e357-4ec1-876b-79e5be38f98c")
+	)
+	(wire
+		(pts
+			(xy 25.4 123.19) (xy 27.94 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc74eeeb-c7ce-406b-9b5c-87f83058f6f9")
+	)
+	(wire
+		(pts
+			(xy 27.94 167.64) (xy 30.48 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd47116c-dfcf-499f-86f8-9796a8bddff9")
+	)
+	(wire
+		(pts
+			(xy 55.88 85.09) (xy 58.42 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0ee83c5-9418-4b06-a2e5-3de6bb4ce5b3")
+	)
+	(wire
+		(pts
+			(xy 55.88 30.48) (xy 58.42 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1bc9d1a-0f8d-480e-b6d2-ea3bafb3fdb7")
+	)
+	(wire
+		(pts
+			(xy 245.11 144.78) (xy 247.65 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3d3908c-fd87-471c-becc-b7f613515a57")
+	)
+	(wire
+		(pts
+			(xy 273.05 135.89) (xy 275.59 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d91eb685-976f-41ad-9c07-16197ea7602b")
+	)
+	(wire
+		(pts
+			(xy 27.94 149.86) (xy 30.48 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd78836d-a8de-4d2a-b545-f5d6882c5971")
+	)
+	(wire
+		(pts
+			(xy 50.8 76.2) (xy 53.34 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df5c03b2-1f5d-434c-854e-3ef870a5d05e")
+	)
+	(wire
+		(pts
+			(xy 275.59 97.79) (xy 278.13 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2a31145-e7ea-4be0-8ceb-3a0845e78103")
+	)
+	(wire
+		(pts
+			(xy 273.05 153.67) (xy 275.59 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e438add3-dee9-476b-b836-b75d34f3e380")
+	)
+	(wire
+		(pts
+			(xy 271.78 44.45) (xy 274.32 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4acfd2e-c351-4f90-9fb7-7f7665404299")
+	)
+	(wire
+		(pts
+			(xy 242.57 118.11) (xy 245.11 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e529fb65-3f32-43c9-9be0-6e7c837d109b")
+	)
+	(wire
+		(pts
+			(xy 276.86 53.34) (xy 279.4 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5e214b0-4c5b-4d3d-8944-3292bec82ddd")
+	)
+	(wire
+		(pts
+			(xy 270.51 153.67) (xy 273.05 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6c67ac3-b6d7-44df-bac4-5138061b7745")
+	)
+	(wire
+		(pts
+			(xy 276.86 44.45) (xy 279.4 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e79d9905-25d8-4691-a6da-0c4b19e0c74a")
+	)
+	(wire
+		(pts
+			(xy 55.88 132.08) (xy 58.42 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed545ebb-8288-41a9-bec4-6f0afee29c06")
+	)
+	(wire
+		(pts
+			(xy 270.51 106.68) (xy 273.05 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee537a14-c9a0-452e-a110-8e3d93524cd2")
+	)
+	(wire
+		(pts
+			(xy 242.57 144.78) (xy 245.11 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef02a9a5-25ba-4c8c-98a7-315c9e70d77e")
+	)
+	(wire
+		(pts
+			(xy 278.13 135.89) (xy 280.67 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1241edb-0d1f-4f1a-ba5c-129d93607155")
+	)
+	(wire
+		(pts
+			(xy 245.11 127) (xy 247.65 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1efa7a6-d3f5-4ea8-b4e4-77f829881ee5")
+	)
+	(wire
+		(pts
+			(xy 269.24 35.56) (xy 271.78 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4e09762-a5f8-4f95-a99d-d1fd95c67f10")
+	)
+	(wire
+		(pts
+			(xy 57.15 49.53) (xy 59.69 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5877b71-05ac-4520-afce-e684ce03ae8b")
+	)
+	(wire
+		(pts
+			(xy 278.13 62.23) (xy 280.67 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5c61447-e056-48a6-a946-41679b643312")
+	)
+	(wire
+		(pts
+			(xy 242.57 162.56) (xy 245.11 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f962592f-8311-4713-8d1f-c522def35e57")
+	)
+	(wire
+		(pts
+			(xy 275.59 135.89) (xy 278.13 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa26157f-0f5f-4db3-953a-fb9074008439")
+	)
+	(wire
+		(pts
+			(xy 276.86 35.56) (xy 279.4 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa813c01-19a1-4ae2-82ca-83d39e6b1ad1")
+	)
+	(wire
+		(pts
+			(xy 50.8 67.31) (xy 53.34 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "facceb14-4c1f-4e32-8c50-99b2bfebba9b")
+	)
+	(wire
+		(pts
+			(xy 270.51 144.78) (xy 273.05 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb2ca3e8-f1ca-4584-8dc8-5bdabca3d4c5")
+	)
+	(wire
+		(pts
+			(xy 250.19 153.67) (xy 252.73 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe70f37f-6540-46b7-a8f6-36a23e6ec507")
+	)
+	(wire
+		(pts
+			(xy 57.15 40.64) (xy 59.69 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff3e48e2-6300-49c2-9806-4c043efdc484")
+	)
+	(label "GND3"
+		(at 242.57 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "03122e93-8757-497e-87be-f5da4b9ea232")
+	)
+	(label "GPIO20"
+		(at 242.57 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "03a4e2f9-16dc-40a5-89b9-01deaf8f0a6e")
+	)
+	(label "GPIO39"
+		(at 270.51 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "050668b0-ddb8-4ec3-b9cd-02f43918e6ed")
+	)
+	(label "GPIO48"
+		(at 158.75 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0512d4d6-0abb-4fe2-9534-8c1680fb8411")
+	)
+	(label "GPIO19"
+		(at 242.57 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0865edcf-8945-49cd-b663-5a7dc7b0e434")
+	)
+	(label "GPIO10"
+		(at 127 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "09ddf572-4914-4f82-bd98-adfbe4546c4a")
+	)
+	(label "GPIO38"
+		(at 50.8 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ab6f44c-ff78-4ff5-82a2-76c3a10cbbcf")
+	)
+	(label "GPIO43"
+		(at 158.75 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b051bc6-d6d7-4b89-8b7e-c1bfad9d2a89")
+	)
+	(label "GPIO47"
+		(at 22.86 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "100a4ded-4d79-4b81-a624-3ae87c138068")
+	)
+	(label "GPIO5"
+		(at 127 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1665fe7e-5d33-489f-a955-5960160c0c5a")
+	)
+	(label "GPIO18"
+		(at 127 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "18909b11-84ae-4afa-b73c-8378b9ddee00")
+	)
+	(label "GPIO01"
+		(at 158.75 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1cdb57bf-7ab1-4a50-870f-00ff791181cd")
+	)
+	(label "GPIO44"
+		(at 269.24 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1ee453ca-90cb-4d1e-a58b-ad52b7b885ef")
+	)
+	(label "GPIO47"
+		(at 242.57 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1f507c85-cde1-426e-abf9-e5de768fd5b4")
+	)
+	(label "GPIO19"
+		(at 158.75 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2166573c-14f3-463c-b6cd-93610d101aac")
+	)
+	(label "GPIO19"
+		(at 22.86 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "23594724-434b-472a-a77c-4f478503d4d0")
+	)
+	(label "GPIO20"
+		(at 22.86 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "24549e0d-c780-4e3b-9cc5-f2876ecc490a")
+	)
+	(label "GPIO01"
+		(at 49.53 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "26106bd3-c48d-44b5-89fc-8bae07c877e8")
+	)
+	(label "GPIO44"
+		(at 158.75 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "284c085f-a210-4675-bde6-07e8855b75af")
+	)
+	(label "GND4"
+		(at 127 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2a3bbc39-fb29-4b7c-9da8-3fd006a69c25")
+	)
+	(label "GPIO45"
+		(at 158.75 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2dc52978-b9da-4301-8ab2-13587cf44aca")
+	)
+	(label "GPIO41"
+		(at 158.75 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3128120e-884c-42d3-9e5c-1e2e3560d24d")
+	)
+	(label "GPIO45"
+		(at 270.51 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "38b9027f-4f9c-44eb-bb6e-b29a6cba773b")
+	)
+	(label "GPIO44"
+		(at 49.53 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "40dac73d-3e46-4b39-8e94-d3bd843aa2e0")
+	)
+	(label "GPIO16"
+		(at 127 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4187d51e-583d-4054-8228-b328b53090ed")
+	)
+	(label "GND2"
+		(at 22.86 158.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4596f2fc-7248-4eae-a222-5481a2c55101")
+	)
+	(label "GPIO17"
+		(at 127 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "45a55c7d-5f08-4f3c-b652-6b4d1d82699c")
+	)
+	(label "RST"
+		(at 127 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "46a8308a-6d47-49b1-9f0d-1afe30bbf3aa")
+	)
+	(label "GND3"
+		(at 158.75 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "472f5fb1-c9d9-47ec-a25a-26950f73bd13")
+	)
+	(label "GPIO41"
+		(at 270.51 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "48f2bc0c-4311-47a5-b5d6-e6cc55303526")
+	)
+	(label "GPIO14"
+		(at 127 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4b002d83-a7d0-4616-80a9-ab866c60f373")
+	)
+	(label "GPIO12"
+		(at 127 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4bb08ad5-46e9-419b-9122-a1e70eed3721")
+	)
+	(label "GPIO21"
+		(at 22.86 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4c75d27e-dbd3-485d-96ef-3cd73c9c3129")
+	)
+	(label "GPIO00"
+		(at 270.51 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e4502f7-d7d4-4dbf-a21c-1e82d1bc1b1f")
+	)
+	(label "GPIO37"
+		(at 270.51 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "56039378-6de7-45b8-b7d1-9f736ea803a2")
+	)
+	(label "GPIO47"
+		(at 158.75 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5bd1675e-0e96-486d-bdf4-c2f352ffcba3")
+	)
+	(label "GPIO00"
+		(at 158.75 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6550b73a-16f1-43c9-9da2-584169aa7370")
+	)
+	(label "3V3-1"
+		(at 48.26 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6883fa03-99ec-4921-a301-1350f8e21b0f")
+	)
+	(label "GPIO21"
+		(at 242.57 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "68e0f18a-8a43-41b7-a491-b3282dfdce33")
+	)
+	(label "3V3-2"
+		(at 127 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "68f5943b-148b-4a91-9948-9de1f09dd89c")
+	)
+	(label "GPIO42"
+		(at 158.75 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69b9e0f7-ece6-4796-b3c1-b00ca04ecc07")
+	)
+	(label "GPIO42"
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6a38a54e-14f1-43b2-ac8d-b1a6b2e7d211")
+	)
+	(label "GPIO01"
+		(at 269.24 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6a5f0946-1f0b-4442-852a-6ff5df6caa7c")
+	)
+	(label "GPIO02"
+		(at 50.8 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "74521ebd-dd94-460a-a20a-7393c4ff88e7")
+	)
+	(label "GPIO4"
+		(at 127 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "76822a41-42cb-42af-a7e2-3d898f8425f2")
+	)
+	(label "GPIO21"
+		(at 158.75 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7967ffab-b042-4e2d-9f57-66e93b8087c8")
+	)
+	(label "GPIO48"
+		(at 50.8 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "84344dea-1446-4f2e-ba7c-21757f9325df")
+	)
+	(label "GPIO39"
+		(at 50.8 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "863b13a7-188e-46da-ab2f-905ea825fbf5")
+	)
+	(label "GPIO9"
+		(at 127 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "888c336b-472c-4953-a316-b273318ed23a")
+	)
+	(label "GPIO36"
+		(at 158.75 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "889f5c91-fb63-41e7-a000-73be46c11a37")
+	)
+	(label "GPIO48"
+		(at 270.51 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a2691ac-ed10-401a-862d-51bbde2ecb06")
+	)
+	(label "GPIO00"
+		(at 50.8 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8e27e012-583f-416f-9c4c-befd433c936d")
+	)
+	(label "3V3-2"
+		(at 49.53 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8f3fb929-fdb3-4413-927b-c891a04dc17f")
+	)
+	(label "GPIO36"
+		(at 50.8 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "92c4cb2a-32f1-4f56-813e-b275a6ba9342")
+	)
+	(label "GPIO40"
+		(at 50.8 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9dd2102b-dc3c-4b69-8352-9eb330d638ac")
+	)
+	(label "GPIO38"
+		(at 270.51 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9e5adb8b-a15b-4850-ac93-1e5a3cef5515")
+	)
+	(label "GPIO40"
+		(at 270.51 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9fdc3efc-1d20-419c-8f56-f66aa7f2507b")
+	)
+	(label "GPIO02"
+		(at 270.51 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a0d40b02-c46d-4349-a3ac-bdd0e8d3f028")
+	)
+	(label "GND3"
+		(at 22.86 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a3ae8f90-a77d-4a54-8776-4551791260a8")
+	)
+	(label "GPIO35"
+		(at 270.51 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a743641e-6611-45e6-9d7c-5f19f7010dae")
+	)
+	(label "GPIO39"
+		(at 158.75 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8b34501-fa0f-4fd0-be8f-18ca147808a4")
+	)
+	(label "GND1"
+		(at 158.75 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac98074f-f4c7-4556-bcb3-9f0a35a012e6")
+	)
+	(label "GPIO38"
+		(at 158.75 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4c7eba7-e3d0-4600-92e8-f87712378f14")
+	)
+	(label "GPIO7"
+		(at 127 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bf160b9c-ea7a-4fdc-89e5-31dac06f6973")
+	)
+	(label "GPIO20"
+		(at 158.75 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c0931054-c3e2-4203-9c8f-aea0963fb226")
+	)
+	(label "GPIO02"
+		(at 158.75 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c38c70a9-b0e9-45fa-8c82-a4e7c49af256")
+	)
+	(label "GPIO35"
+		(at 158.75 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4312e22-64aa-4914-be2b-53a452faa1a6")
+	)
+	(label "GPIO41"
+		(at 50.8 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7dd1ec8-af7b-4b99-b37f-8a17214d0ecb")
+	)
+	(label "GPIO36"
+		(at 270.51 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cc959545-c678-4f3c-b94e-11fb9f2f08dc")
+	)
+	(label "GPIO15"
+		(at 127 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d713706e-8328-4652-ac4e-67574820231e")
+	)
+	(label "GPIO35"
+		(at 50.8 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d7b055b1-b310-4843-8c5c-b4ea72bff6cd")
+	)
+	(label "GPIO40"
+		(at 158.75 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d93ca925-a9d7-4648-a2dd-aec9675d4259")
+	)
+	(label "GPIO37"
+		(at 50.8 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dbab3766-f8cc-4f7f-8bff-ee16bc957e64")
+	)
+	(label "GPIO37"
+		(at 158.75 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e30b16ad-6931-4831-85be-92de5dad9b81")
+	)
+	(label "5V"
+		(at 127 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7c95748-a777-4664-969e-a1a203c823a8")
+	)
+	(label "GPIO13"
+		(at 127 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7e490fc-47a9-46aa-a5c2-f10c7ae632f0")
+	)
+	(label "GPIO43"
+		(at 269.24 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ea369a94-11a4-4492-9491-d4f6878bffa8")
+	)
+	(label "GPIO46"
+		(at 127 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eb3c1100-f21a-4d49-8e55-5fcede1cf014")
+	)
+	(label "GND1"
+		(at 267.97 25.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec045f39-83f0-4940-bf30-bfcb6e8d3feb")
+	)
+	(label "GND2"
+		(at 242.57 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ecc78d50-88d9-42d3-b579-58756e9fd786")
+	)
+	(label "3V3-1"
+		(at 127 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f1fe1951-01d0-4cb2-bd49-9cd5524a6d9e")
+	)
+	(label "GPIO3"
+		(at 127 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f4024570-395c-4ec1-a00b-721b12371687")
+	)
+	(label "GND2"
+		(at 158.75 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5660ad5-8961-46a2-93e7-1fdf93d52916")
+	)
+	(label "GPIO6"
+		(at 127 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f8bcea20-3164-4e58-9970-277a3053007f")
+	)
+	(label "GPIO8"
+		(at 127 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f9473840-ce02-46e3-94a8-fe48d19aebb8")
+	)
+	(label "GPIO45"
+		(at 50.8 158.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fa11d42b-9e0f-4456-8117-5cb1a5a301a8")
+	)
+	(label "GPIO11"
+		(at 127 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fc9b03e6-ece4-47d3-9a80-190e23872439")
+	)
+	(label "GPIO42"
+		(at 270.51 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ff4fb4c6-3600-46dc-8fbb-329bbea66e1d")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04126aa7-35e2-41b8-953a-bfc60540d5f3")
+		(property "Reference" "J7"
+			(at 275.59 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "eaeb22bc-fc74-4052-8d5c-246adf82fc38")
+		)
+		(pin "3"
+			(uuid "4db3fee8-26f4-41e9-ba2e-afea3d76133a")
+		)
+		(pin "2"
+			(uuid "9122cc79-9af1-4be0-9a75-19958e96d1c3")
+		)
+		(pin "4"
+			(uuid "1b126ff6-69ea-46bc-93c2-a962196aee5a")
+		)
+		(pin "1"
+			(uuid "7312c055-50e5-4ada-a592-21c5d7c8eaa8")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0bde7df1-ffd4-4831-8158-b6d328eb1f58")
+		(property "Reference" "J6"
+			(at 275.59 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "256763a6-414e-412a-a96f-837b39f056e1")
+		)
+		(pin "3"
+			(uuid "ded21ba1-8610-41dd-97d3-046648296167")
+		)
+		(pin "2"
+			(uuid "3fc481f4-c8bd-4dee-9ec0-83da0a985779")
+		)
+		(pin "4"
+			(uuid "8778b79e-c247-431e-9d89-7f837b6aac8e")
+		)
+		(pin "1"
+			(uuid "e11031ba-10c8-4809-98eb-a6d006b96f2e")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 130.81 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1074a9ac-c8d3-4397-83e4-fafa5d5f614e")
+		(property "Reference" "J19"
+			(at 275.59 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "3f668642-f9bd-4afd-84e4-5abf22d7b5d8")
+		)
+		(pin "3"
+			(uuid "ad7cdcec-a403-4cde-a7c1-9198345311fc")
+		)
+		(pin "2"
+			(uuid "2af79bbf-6570-41e6-81ca-35c640e4e8ea")
+		)
+		(pin "4"
+			(uuid "929ce682-85fc-48db-bceb-203e1eaef35f")
+		)
+		(pin "1"
+			(uuid "7b252f35-f930-4636-bcd4-ccf40f92991e")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 92.71 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11326327-bb04-490a-9687-45693993cd3c")
+		(property "Reference" "J9"
+			(at 275.59 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "9827df82-c623-460b-af61-c50d2e4d0a47")
+		)
+		(pin "3"
+			(uuid "57dfc115-72e7-44e0-99f2-dcb4d4f61616")
+		)
+		(pin "2"
+			(uuid "b87c9300-ae44-410a-b131-7f3318ac0544")
+		)
+		(pin "4"
+			(uuid "1c194b2a-8808-45d4-8d58-de1bee96f699")
+		)
+		(pin "1"
+			(uuid "f802bdb7-16ce-46d8-bbc0-88a95c5d789c")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "164d3132-dd68-4112-b7e4-e1e30b9f9576")
+		(property "Reference" "J?"
+			(at 55.88 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "1fa196d9-4022-4790-a0fc-9c67894c4edf")
+		)
+		(pin "3"
+			(uuid "25485e3c-974f-4aaa-aafe-6ffd6eebcf4d")
+		)
+		(pin "2"
+			(uuid "f784a3a0-0948-4e93-b2d2-fe51e412fd04")
+		)
+		(pin "4"
+			(uuid "15d86e2c-0aa3-4c2b-ba0e-9a6fc79a283a")
+		)
+		(pin "1"
+			(uuid "3ae9234a-ed8f-429c-b5d8-f3882c3f7830")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 27.94 118.11 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "16a1b2e4-db63-48cd-a6d0-e341a7efc90c")
+		(property "Reference" "J?"
+			(at 27.94 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 27.94 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 27.94 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "900521f7-7bd6-4887-b00d-d7d80f085636")
+		)
+		(pin "3"
+			(uuid "13db9eb7-4d7c-4ded-ac96-7ecd8ac34b2e")
+		)
+		(pin "2"
+			(uuid "d6085be7-a263-48ad-9c5b-d43c0698d5f0")
+		)
+		(pin "4"
+			(uuid "348eaf2a-add7-4ce8-a96d-a1f994d466a1")
+		)
+		(pin "1"
+			(uuid "1212eb36-cb3e-4cba-8805-73a9a6875e24")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 27.94 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ee21a73-d60b-4d70-a93e-7325a761dd60")
+		(property "Reference" "J?"
+			(at 27.94 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 27.94 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 27.94 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "cd560b1a-159e-48c1-b101-c63e53699d1d")
+		)
+		(pin "3"
+			(uuid "51de70b1-a399-42cb-9011-a6ff01f53263")
+		)
+		(pin "2"
+			(uuid "751007a6-5ba0-4fa1-b9ea-4d567f33dec7")
+		)
+		(pin "4"
+			(uuid "e16ec79b-d1a8-49ef-9dd6-1941e2331b03")
+		)
+		(pin "1"
+			(uuid "444a4bf6-9f70-4b1a-ba16-bfb7c8954271")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 27.94 135.89 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "225fd6cc-9ccf-4cf5-af6b-7d29c5166716")
+		(property "Reference" "J?"
+			(at 27.94 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 27.94 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 27.94 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "632bb6f4-399b-454b-8633-dcbee753671e")
+		)
+		(pin "3"
+			(uuid "b76af015-00be-4475-b9ca-579487d5efd2")
+		)
+		(pin "2"
+			(uuid "9e4d4529-f0a6-489a-a326-adb71b74c2b5")
+		)
+		(pin "4"
+			(uuid "bc321cbc-c612-44aa-ad2d-160b9d248378")
+		)
+		(pin "1"
+			(uuid "f4f91f93-97f7-47e0-b001-182201ad017b")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 144.78 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "228e633e-0f1d-4a62-9e91-746320a3976e")
+		(property "Reference" "J?"
+			(at 55.88 138.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "26c0b4ff-1d78-4b75-915d-7037c4da1b52")
+		)
+		(pin "3"
+			(uuid "453ac31d-9fb4-47ba-a0e1-204cb4f386f5")
+		)
+		(pin "2"
+			(uuid "3a02c345-aea0-4fca-83f2-41d9bab5cea0")
+		)
+		(pin "4"
+			(uuid "e47a3055-4106-4a1b-984a-17dcf2c0f18b")
+		)
+		(pin "1"
+			(uuid "ed16b69e-e432-4d13-9d42-00226840f095")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 54.61 35.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24f29396-a18a-447a-b05a-5ad9cce7cb6a")
+		(property "Reference" "J?"
+			(at 54.61 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 54.61 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 54.61 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 54.61 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "8220e7cb-9d6f-4381-b209-1f4522ee63c6")
+		)
+		(pin "3"
+			(uuid "e74dfe8e-c025-4ebf-b69e-0146cc8492d0")
+		)
+		(pin "2"
+			(uuid "b8f3a00d-09b1-497b-822c-5826a69060db")
+		)
+		(pin "4"
+			(uuid "4b858ab4-c479-4846-b98e-112b4485b4c9")
+		)
+		(pin "1"
+			(uuid "8274df4e-d268-417a-a6a8-1030b836c729")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "260c3e38-77a3-4439-a90b-33d191ce10a9")
+		(property "Reference" "J10"
+			(at 275.59 95.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "bd4cdf68-0508-4819-a7b8-83df5079cca3")
+		)
+		(pin "3"
+			(uuid "571e081c-adc8-47ac-869e-63f5e6056280")
+		)
+		(pin "2"
+			(uuid "f2113938-03c1-44fa-9a80-57bcc767a989")
+		)
+		(pin "4"
+			(uuid "27c1de85-886e-4a03-953e-0384038cfa7d")
+		)
+		(pin "1"
+			(uuid "8697febe-4345-4b3d-ab57-b8dd4d1628ac")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26c723c3-542c-4718-834c-fac873e3d5b8")
+		(property "Reference" "J?"
+			(at 55.88 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "66629081-36d4-4820-b42a-5192c017eb94")
+		)
+		(pin "3"
+			(uuid "dd8044bd-ade6-495d-944a-dfa0c2b7c457")
+		)
+		(pin "2"
+			(uuid "70199a4f-ff4c-463d-a600-f8fa6ee71a9c")
+		)
+		(pin "4"
+			(uuid "b615bdd2-1d1f-4180-9cd0-8cfa0b755d8c")
+		)
+		(pin "1"
+			(uuid "eaba587d-81cb-4b1b-8b85-d2963d276291")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 62.23 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3546a263-9f13-45c9-a7b4-15ed3a98cfd4")
+		(property "Reference" "J?"
+			(at 55.88 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "05967806-e33b-46d7-8bbe-aca108691e03")
+		)
+		(pin "3"
+			(uuid "98f790bf-ff3e-4974-8170-d0741c796c6a")
+		)
+		(pin "2"
+			(uuid "4c5f2716-0b5d-45ac-a8d3-6050b0d9da24")
+		)
+		(pin "4"
+			(uuid "dde749a7-e8cc-4d3d-a96c-a1fb21b743bc")
+		)
+		(pin "1"
+			(uuid "72c8bc57-8aa1-4895-958d-88c95c9dae59")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 135.89 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3625e72c-f830-475c-9d4c-25e9e7bf6019")
+		(property "Reference" "J?"
+			(at 55.88 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "f28f6536-a536-42bc-9cdf-27f48634d979")
+		)
+		(pin "3"
+			(uuid "0a24fa43-2137-4201-a762-66019dde6cc4")
+		)
+		(pin "2"
+			(uuid "a41f5c94-fac1-4601-9ed7-afdf2ea17376")
+		)
+		(pin "4"
+			(uuid "d27aa59e-e7c9-429d-b5ab-a9e2fc2132e1")
+		)
+		(pin "1"
+			(uuid "17ddbfee-3dd1-4e5c-b28e-15a0c17dc691")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 274.32 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3dbe79a7-8e96-4872-8234-d4f12ebe28dd")
+		(property "Reference" "J2"
+			(at 274.32 24.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 274.32 26.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 274.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 274.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "bc5db1cc-1d99-4e02-b53b-3000e77746af")
+		)
+		(pin "3"
+			(uuid "a9c5bd96-d659-4b98-b611-33559a88c69a")
+		)
+		(pin "2"
+			(uuid "a2d2f6f0-40ce-4927-92e7-65dee36c8ddd")
+		)
+		(pin "4"
+			(uuid "fc317c78-b835-4b0f-a497-4c41e283f7de")
+		)
+		(pin "1"
+			(uuid "d3f42a94-3f7a-45f8-8db4-4b784c6d6306")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43e1c650-1b65-48b5-b223-86c760f7b0da")
+		(property "Reference" "J?"
+			(at 55.88 100.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 102.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "8de53d0e-69b1-49ab-aa23-7dc78bc2cd7f")
+		)
+		(pin "3"
+			(uuid "37022137-2273-4254-a60c-5aa61bcaea9a")
+		)
+		(pin "2"
+			(uuid "f6691f38-efc6-4294-8ca1-2f60411645c3")
+		)
+		(pin "4"
+			(uuid "450e3b7e-1746-4873-b62d-db8f5d20992e")
+		)
+		(pin "1"
+			(uuid "f42e454a-ccec-4306-8127-27dbebc2a63f")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 157.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47b1e583-333f-44b2-bf10-030b9498bcc2")
+		(property "Reference" "J22"
+			(at 275.59 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 153.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "92376007-19bb-463b-8017-9f7b357bedd2")
+		)
+		(pin "3"
+			(uuid "75594cb8-a340-420a-8bfe-3bfb45a14bf0")
+		)
+		(pin "2"
+			(uuid "8101f38e-db23-4298-b3c3-f6d694c58fbc")
+		)
+		(pin "4"
+			(uuid "c5ff1f91-8fa2-4f0e-973b-7a7764ce8520")
+		)
+		(pin "1"
+			(uuid "473d707a-199a-4566-ba8a-8775cb848c1e")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 54.61 44.45 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "489f7f4c-8f51-486c-b4d0-8e6081cef7a0")
+		(property "Reference" "J?"
+			(at 54.61 38.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 54.61 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 54.61 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 54.61 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "aefa53b5-e2e2-4f85-824b-7093ffc7d5c0")
+		)
+		(pin "3"
+			(uuid "65566cf1-6e5f-44de-bed8-fa5d6c6a50bd")
+		)
+		(pin "2"
+			(uuid "fe9aae7e-5401-49d1-bc32-a1ff4be1707f")
+		)
+		(pin "4"
+			(uuid "e9c29acb-fad8-43eb-ad07-62d0d69e17cf")
+		)
+		(pin "1"
+			(uuid "532c3eaf-2f37-418f-94cc-024fb0e0453d")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 247.65 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "496e841d-898d-4896-8c03-16d9fe197623")
+		(property "Reference" "J14"
+			(at 247.65 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 247.65 135.89 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 247.65 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 247.65 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "e1b65741-cc68-48be-b495-9aa86b577ecd")
+		)
+		(pin "3"
+			(uuid "1d8fc0fd-de38-4a60-9b0f-44d2bd083a48")
+		)
+		(pin "2"
+			(uuid "a6fa96c2-798d-4c7c-befc-364a425f4fb8")
+		)
+		(pin "4"
+			(uuid "662b943c-0b2c-499e-9c66-d65e1cee8c90")
+		)
+		(pin "1"
+			(uuid "7b4cc6a0-c938-4d02-8c82-b01d5355c06f")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 162.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4c2b078a-85fe-4401-a624-e23ab811b2ed")
+		(property "Reference" "J?"
+			(at 55.88 156.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "b6f8bedc-0792-4766-a17d-49d6577e8848")
+		)
+		(pin "3"
+			(uuid "c7de6166-e9a9-41a8-a1f2-40e81775c753")
+		)
+		(pin "2"
+			(uuid "d66ad23d-4a79-4551-8317-d785456d6954")
+		)
+		(pin "4"
+			(uuid "442ebd25-4c06-4218-83c7-2135078f211b")
+		)
+		(pin "1"
+			(uuid "106e7b3c-4e93-4f8c-a5a8-c2684715ac70")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 247.65 148.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5d4c1dca-da53-4c5a-b0f6-edc6ab05e5e9")
+		(property "Reference" "J15"
+			(at 247.65 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 247.65 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 247.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 247.65 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "6233c9ea-3909-4a65-a85f-6e0f9f52b6b0")
+		)
+		(pin "3"
+			(uuid "4628d416-fbb4-48a9-87eb-f14bbf5fefa1")
+		)
+		(pin "2"
+			(uuid "775bd339-29d9-4286-848e-62056542b633")
+		)
+		(pin "4"
+			(uuid "5c2c8355-5c93-437c-8d81-bf4c231d3152")
+		)
+		(pin "1"
+			(uuid "729b4c7f-3839-4866-bea0-cadb5f5ab2c5")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60d9c4a2-acff-4a34-a2fc-7136e102c580")
+		(property "Reference" "J?"
+			(at 55.88 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "6d08c56a-54c2-480c-8fe8-cca0da5ebf48")
+		)
+		(pin "3"
+			(uuid "f50ff8a2-74d7-4a13-b2f8-2e5fa925cc32")
+		)
+		(pin "2"
+			(uuid "359fc189-b0ee-42f8-9e9f-3c59d141a149")
+		)
+		(pin "4"
+			(uuid "d2c1f1e6-b505-4cbd-bc58-9ca3950b7bea")
+		)
+		(pin "1"
+			(uuid "1404cbe4-92d1-49ec-86cc-ae432fcf4563")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 274.32 48.26 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b193bb7-86bd-4809-b0ab-88febe786ac6")
+		(property "Reference" "J4"
+			(at 274.32 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 274.32 44.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 274.32 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 274.32 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "5e7900ce-a091-4be5-a477-6abcce21c4b2")
+		)
+		(pin "3"
+			(uuid "ac2dde4a-c11a-4d83-9ecb-21d2c8374fa3")
+		)
+		(pin "2"
+			(uuid "f04888fe-a3c0-4b22-bf63-9480a30088c1")
+		)
+		(pin "4"
+			(uuid "4edf9d95-c803-452a-8fb0-3104fa5e68c8")
+		)
+		(pin "1"
+			(uuid "213dff86-515c-451e-92cc-edb63d75e8f3")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 54.61 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6bc63efb-e95d-4488-a0df-7621ad664c0f")
+		(property "Reference" "J?"
+			(at 54.61 46.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 54.61 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 54.61 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 54.61 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "3dd355f8-4901-44c0-a89e-28c00af74d2e")
+		)
+		(pin "3"
+			(uuid "0bf99efe-4066-4013-952c-b598f39a2aa1")
+		)
+		(pin "2"
+			(uuid "18488b43-3e9f-4076-967e-4a17ad086da7")
+		)
+		(pin "4"
+			(uuid "4301dfac-e01f-44f8-ba82-75bc167b3e59")
+		)
+		(pin "1"
+			(uuid "688c45c0-2d28-4117-bc05-10efb59e2b50")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 118.11 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6cedf710-b3d3-4da9-b3f3-a00f3390001c")
+		(property "Reference" "J?"
+			(at 55.88 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "c93647bb-9c63-41a7-b5af-9e81e621c474")
+		)
+		(pin "3"
+			(uuid "f0e567f8-9f56-4843-9f45-e22b0c50ffe4")
+		)
+		(pin "2"
+			(uuid "fcdf2b7e-f1ec-4861-88bb-ba4f1e53478a")
+		)
+		(pin "4"
+			(uuid "c7f14dcb-dbdd-41cb-8418-680a48cd178e")
+		)
+		(pin "1"
+			(uuid "9a3ca288-c8cf-446a-9dfa-a8ff7a87fdcb")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 27.94 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6dc5bf51-3f3b-4c23-83ea-7ff738931e59")
+		(property "Reference" "J?"
+			(at 27.94 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 27.94 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 27.94 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "9fe67716-30ba-46ab-8899-c285fcfc5a7b")
+		)
+		(pin "3"
+			(uuid "70b6245a-b2c6-4e6d-8f19-c47e8ede7b8f")
+		)
+		(pin "2"
+			(uuid "73578c9c-522e-4053-be95-d364bfcd1b9b")
+		)
+		(pin "4"
+			(uuid "be8c77fe-1972-40df-b8f6-49bc9b681307")
+		)
+		(pin "1"
+			(uuid "7bb73744-34cd-4ef1-a190-68ab57aba921")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e0e948f-8e19-4253-9fec-bfea06c25b44")
+		(property "Reference" "J8"
+			(at 275.59 77.47 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "254f9498-23ac-430d-8a6d-2a941bb0b6c3")
+		)
+		(pin "3"
+			(uuid "5fdca4b4-68d5-465a-964c-ba50ce4736a2")
+		)
+		(pin "2"
+			(uuid "b7c78ab2-d464-4db5-87ed-2425ff8505f8")
+		)
+		(pin "4"
+			(uuid "0c4a72dc-db7e-40b6-b8c9-a6ddcf6cc3ad")
+		)
+		(pin "1"
+			(uuid "9ffae962-9f87-48de-866e-79d587e135c8")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Symbols_JML:ESP32-S3-DevKitC-1")
@@ -1550,7 +7163,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
-		(at 173.99 49.53 90)
+		(at 274.32 39.37 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1559,9 +7172,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9f9121b9-f5db-49b4-b9d8-6624d016a8d4")
-		(property "Reference" "J1"
-			(at 173.99 43.18 90)
+		(uuid "88923093-d490-4580-a000-ca32a657cffd")
+		(property "Reference" "J3"
+			(at 274.32 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1571,7 +7184,7 @@
 			)
 		)
 		(property "Value" "Conn_01x05"
-			(at 173.99 45.72 90)
+			(at 274.32 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1580,8 +7193,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 173.99 49.53 0)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 274.32 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1592,7 +7205,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 49.53 0)
+			(at 274.32 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1603,7 +7216,452 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 173.99 49.53 0)
+			(at 274.32 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "7ac205de-ea72-45b0-9c19-31f62e6678f0")
+		)
+		(pin "3"
+			(uuid "97e1bdb3-86aa-4e9f-998a-1f2f3ad8f85b")
+		)
+		(pin "2"
+			(uuid "a44dd935-cf3c-4cf8-a4ec-31812124f470")
+		)
+		(pin "4"
+			(uuid "fbd01106-4e25-4a9c-ae35-b14f6e524dbd")
+		)
+		(pin "1"
+			(uuid "5df4c99c-8934-49b5-978a-33d51343ec48")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 27.94 144.78 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91b3b8da-949f-4968-981e-0b10125a557a")
+		(property "Reference" "J?"
+			(at 27.94 138.43 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 27.94 140.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 27.94 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "f55570c8-3432-4331-bc20-c86efbefa421")
+		)
+		(pin "3"
+			(uuid "026012f0-ab9a-462e-8d42-4496d9e5aa16")
+		)
+		(pin "2"
+			(uuid "fe95b451-28e4-4335-b50a-80ad338a339c")
+		)
+		(pin "4"
+			(uuid "1ae79cf5-03b1-46c6-8faa-ce0385172fc1")
+		)
+		(pin "1"
+			(uuid "64784b02-77aa-4d6a-bc8d-869da1216a34")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 247.65 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9455030e-b484-44d8-9586-abfbb53f3500")
+		(property "Reference" "J12"
+			(at 247.65 115.57 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 247.65 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 247.65 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 247.65 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "d57e5770-e4c1-474a-a993-e681c2bfa7f8")
+		)
+		(pin "3"
+			(uuid "3523d1d1-1005-4a8d-b121-168b56de9b45")
+		)
+		(pin "2"
+			(uuid "18b87e73-7d72-4bdf-99df-f288867dd4ee")
+		)
+		(pin "4"
+			(uuid "8424059c-d43d-435b-9e85-9316f4cd1531")
+		)
+		(pin "1"
+			(uuid "804af353-f75e-44d7-97ae-41b4ef62f36e")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 247.65 157.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9646d020-ce1c-43cd-9d80-fed6a2a4f5f8")
+		(property "Reference" "J16"
+			(at 247.65 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 247.65 153.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 247.65 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 247.65 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "e5b805b0-a11c-41bc-a8ec-fea1668309ab")
+		)
+		(pin "3"
+			(uuid "264fa0d8-53a6-4b2c-a739-455d1c0a9527")
+		)
+		(pin "2"
+			(uuid "b2a06d64-2871-4818-bdad-be92a5fb4871")
+		)
+		(pin "4"
+			(uuid "668bc2b5-11c3-4130-9a83-7ecb473a7f70")
+		)
+		(pin "1"
+			(uuid "6bbae0c1-e905-4da2-978e-bd4623c0350f")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 27.94 162.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a64de95-9dba-496a-a5f4-b5c5e1bb390b")
+		(property "Reference" "J?"
+			(at 27.94 156.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 27.94 158.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 27.94 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 27.94 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "541946d8-a4a6-4b55-b903-490f94670d74")
+		)
+		(pin "3"
+			(uuid "5d2a0a3c-a41c-4c49-b0ae-ba160958e20d")
+		)
+		(pin "2"
+			(uuid "2b898031-79a9-4f03-b8b5-1b6e28bcec41")
+		)
+		(pin "4"
+			(uuid "e2ea7caa-c8b4-473c-8ff5-27d6028497df")
+		)
+		(pin "1"
+			(uuid "7421a9bc-b008-400b-99d3-eef704e6209f")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 273.05 20.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f9121b9-f5db-49b4-b9d8-6624d016a8d4")
+		(property "Reference" "J1"
+			(at 273.05 13.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 273.05 16.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 273.05 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 273.05 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1639,7 +7697,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
-		(at 201.93 54.61 90)
+		(at 275.59 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1648,9 +7706,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a1e1d878-d771-461f-973a-ca13462b2296")
-		(property "Reference" "J3"
-			(at 201.93 48.26 90)
+		(uuid "af71f7ce-8361-44ef-a8ab-4defaaf97476")
+		(property "Reference" "J20"
+			(at 275.59 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1660,7 +7718,7 @@
 			)
 		)
 		(property "Value" "Conn_01x05"
-			(at 201.93 50.8 90)
+			(at 275.59 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1669,8 +7727,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 201.93 54.61 0)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1681,7 +7739,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 54.61 0)
+			(at 275.59 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1692,7 +7750,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 201.93 54.61 0)
+			(at 275.59 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1703,24 +7761,24 @@
 			)
 		)
 		(pin "5"
-			(uuid "bdd3ad00-a3f1-4348-9a7f-8bade7812400")
+			(uuid "4dccee49-5593-4a36-9e86-47328ea24025")
 		)
 		(pin "3"
-			(uuid "5e1aee1d-5aee-4a69-844d-c0460994bda5")
+			(uuid "5cf9049d-b641-485b-be58-684eaed1f9e6")
 		)
 		(pin "2"
-			(uuid "bc302a72-c087-4f9e-b041-b6e86237ce5e")
+			(uuid "02bbda71-8b2d-4650-871f-96359e922820")
 		)
 		(pin "4"
-			(uuid "a5226395-c37e-4660-8fea-d4916d2a76fd")
+			(uuid "d4962beb-9541-4325-9178-0fea55b1c855")
 		)
 		(pin "1"
-			(uuid "2925c311-3544-4f6d-b8c1-d95d7280104f")
+			(uuid "177c3d37-e767-4aa5-a41a-576ddd8b3f53")
 		)
 		(instances
 			(project "ESP32-Board"
 				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
-					(reference "J3")
+					(reference "J20")
 					(unit 1)
 				)
 			)
@@ -1728,7 +7786,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
-		(at 187.96 52.07 90)
+		(at 275.59 121.92 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1737,9 +7795,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a28dd52b-24c7-4b03-af64-a97e92dd1f87")
-		(property "Reference" "J2"
-			(at 187.96 45.72 90)
+		(uuid "b00ecdcd-6e9a-4331-bfec-67125795900c")
+		(property "Reference" "J18"
+			(at 275.59 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1749,7 +7807,7 @@
 			)
 		)
 		(property "Value" "Conn_01x05"
-			(at 187.96 48.26 90)
+			(at 275.59 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1758,8 +7816,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 187.96 52.07 0)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1770,7 +7828,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 52.07 0)
+			(at 275.59 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1781,7 +7839,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 187.96 52.07 0)
+			(at 275.59 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1792,24 +7850,825 @@
 			)
 		)
 		(pin "5"
-			(uuid "1ef0c46f-c7e1-4958-b662-1aa839881544")
+			(uuid "57256003-be47-41be-b4ea-b59060853d85")
 		)
 		(pin "3"
-			(uuid "9c1eeae4-5405-46a7-8a04-e909d0fcebcf")
+			(uuid "ca83c75f-9f36-4e10-b9d5-89ba340c1f5d")
 		)
 		(pin "2"
-			(uuid "aa33dba1-968e-453e-9037-46d358b24ecb")
+			(uuid "bd0907e5-2c55-4010-9e3b-2a011b1fb602")
 		)
 		(pin "4"
-			(uuid "5fb23cea-5b96-40d1-b12c-5e4f5af4ed04")
+			(uuid "1e9a36ab-c9e0-47b7-9ed0-f59bb23f5e60")
 		)
 		(pin "1"
-			(uuid "33be03bd-ce71-4f5d-8524-8ac8a9d6381a")
+			(uuid "c8b25536-0466-43bf-881d-a30fb1580bf4")
 		)
 		(instances
 			(project "ESP32-Board"
 				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
-					(reference "J2")
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b037ce5d-47db-4d2b-9a26-35fabd7b1b36")
+		(property "Reference" "J?"
+			(at 55.88 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "f6568792-480e-404f-8ea0-25f471f857bd")
+		)
+		(pin "3"
+			(uuid "36a964de-465e-4c3f-9351-5ff98007cc7e")
+		)
+		(pin "2"
+			(uuid "0a754158-1d66-4559-b9dc-f68a55753734")
+		)
+		(pin "4"
+			(uuid "87165149-5dc4-4f89-b828-d7ddc326ef9f")
+		)
+		(pin "1"
+			(uuid "281f6191-927a-4d4b-bebd-4c620ac9e274")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 57.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b30b9958-302b-4efc-9847-11fdea805924")
+		(property "Reference" "J5"
+			(at 275.59 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "2db101f1-8869-42cc-a12f-2cffa4472928")
+		)
+		(pin "3"
+			(uuid "892ebf5e-0c8c-45ad-9aed-917cfb51ed6f")
+		)
+		(pin "2"
+			(uuid "7362f1bd-3f3c-4348-b609-3cc5415a1430")
+		)
+		(pin "4"
+			(uuid "c4e9225c-7598-4bb3-9379-e76c1f58487c")
+		)
+		(pin "1"
+			(uuid "7810e53f-7bbc-4630-b684-17f37818175d")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 148.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ba5c2819-1eb7-46bd-88f9-d73f09ecac12")
+		(property "Reference" "J21"
+			(at 275.59 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "db15878a-a09f-4aab-90e2-4ba88542dba0")
+		)
+		(pin "3"
+			(uuid "c787ddd9-9296-42ec-8236-82597c001b76")
+		)
+		(pin "2"
+			(uuid "0aec6ee6-5983-4f7f-ad57-b22a5f9dbac9")
+		)
+		(pin "4"
+			(uuid "05759a11-30b2-4a91-9ce5-e220e2baa901")
+		)
+		(pin "1"
+			(uuid "595a35a0-e86f-423c-a658-18ac2b45d217")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 247.65 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1d4d194-f2de-4bb1-b324-898f9e306ce2")
+		(property "Reference" "J11"
+			(at 247.65 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 247.65 109.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 247.65 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 247.65 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "e9521381-0bb3-434c-9990-4c1957a8be52")
+		)
+		(pin "3"
+			(uuid "cfa76792-638c-4054-96fb-28d4b40c42d7")
+		)
+		(pin "2"
+			(uuid "20cd1b35-36c1-4e60-958a-8551ef08039c")
+		)
+		(pin "4"
+			(uuid "379509a5-3b1f-4903-9a73-2e2b57d08062")
+		)
+		(pin "1"
+			(uuid "4649b256-4727-4dd9-92e3-f05f0842a76b")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 53.34 25.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8b6acef-1e80-4684-a845-107d273754c2")
+		(property "Reference" "J?"
+			(at 53.34 19.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 53.34 21.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 53.34 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 53.34 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "cbe30061-d6e7-4785-a562-43de207ec3b6")
+		)
+		(pin "3"
+			(uuid "a2b005c5-efeb-47e0-aea9-3b780c28b3c4")
+		)
+		(pin "2"
+			(uuid "141726ea-589f-4d76-8deb-5a5a84a1b06d")
+		)
+		(pin "4"
+			(uuid "72b98a0b-cd1c-4d86-8d5d-8b7244dfb36a")
+		)
+		(pin "1"
+			(uuid "98a197a4-bd47-4f5b-a03c-167d332da207")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd3f5888-1c56-423a-acc7-1d5eba1d1e3f")
+		(property "Reference" "J?"
+			(at 55.88 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "22d3d99c-c57b-4c6e-a7cd-f017b6f0c3e0")
+		)
+		(pin "3"
+			(uuid "ee8d3203-7d68-41b5-b6a0-23f7eb759a67")
+		)
+		(pin "2"
+			(uuid "eba3d08d-a5d6-4745-b2b3-a7c1ff6e3ac2")
+		)
+		(pin "4"
+			(uuid "c6a35345-d574-48e6-9779-2bc307855273")
+		)
+		(pin "1"
+			(uuid "c8db33b3-020a-46d0-b341-930a921cf55c")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 247.65 130.81 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0ce75a4-b1bf-43ee-a18c-6931de4c60bf")
+		(property "Reference" "J13"
+			(at 247.65 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 247.65 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 247.65 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 247.65 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "c9087b3b-d8a3-450d-a311-6d161e316659")
+		)
+		(pin "3"
+			(uuid "41b202a3-f68a-4d2f-a10f-f91ac824f728")
+		)
+		(pin "2"
+			(uuid "0155c56d-68ec-4d11-b132-edb950987d57")
+		)
+		(pin "4"
+			(uuid "2e23195b-bc70-4387-a32b-ca23f57e6cd9")
+		)
+		(pin "1"
+			(uuid "b689ad11-8d5b-4855-bb7b-712a997007cc")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 275.59 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f37401f4-0736-4446-97b1-7fb1e45f6a9f")
+		(property "Reference" "J17"
+			(at 275.59 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 275.59 109.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 275.59 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 275.59 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "5583d82d-5230-4597-93ec-4f0480d7025a")
+		)
+		(pin "3"
+			(uuid "297a81cc-f361-4d97-8e3e-563b83676a4f")
+		)
+		(pin "2"
+			(uuid "3e6b1ddc-5cbe-4abe-905d-7a3f7d23c960")
+		)
+		(pin "4"
+			(uuid "575f0b5d-01ed-4a85-b1f8-df2b0e051f78")
+		)
+		(pin "1"
+			(uuid "997f1510-2dde-4446-af24-8fe8551a3826")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 55.88 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f88c6589-b13a-4238-b390-4c82f63a7e24")
+		(property "Reference" "J?"
+			(at 55.88 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 55.88 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FootPrints_JML:5hole-strip"
+			(at 55.88 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "6c875365-e44e-4e31-90bb-c386cdffd66c")
+		)
+		(pin "3"
+			(uuid "48663eca-3a29-4004-8535-a56d3c6ee785")
+		)
+		(pin "2"
+			(uuid "02ca1878-bc7f-481c-b25c-463a066aa47f")
+		)
+		(pin "4"
+			(uuid "41fb6333-9d02-4193-ad0c-e04be4228e41")
+		)
+		(pin "1"
+			(uuid "aafb36fd-7c94-4915-92fa-2a5442024de8")
+		)
+		(instances
+			(project "ESP32-Board"
+				(path "/6b1e02da-9d66-420e-b7a3-c2f2d778a25d"
+					(reference "J?")
 					(unit 1)
 				)
 			)
