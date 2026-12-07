@@ -26,7 +26,7 @@ from build123d import (
 
 import common
 from pcb import ColorSpec, module_pcb
-from pinHeaders import TIN_PIN_COLOR, male_pin_header
+from pinHeaders import TIN_PIN_COLOR, jst_ph_connector, male_pin_header
 from usbConnectors import SHELL_COLOR
 
 STEP_MODELS_DIR = Path(__file__).resolve().parent / "stepModels"
@@ -41,6 +41,7 @@ SCREEN_COLORS: dict[str, Color] = {
     "yellow-green": Color(0.55, 0.72, 0.18),
     "black": Color(0.08, 0.09, 0.10),
     "white": Color(0.86, 0.88, 0.90),
+    "epaper": Color(0.78, 0.80, 0.77),
     "red": Color(0.68, 0.12, 0.12),
 }
 
@@ -1640,6 +1641,273 @@ def st7789_240x280(
     return model
 
 
+def mhet_live_epaper_154(
+    pcb_color: ColorSpec = "black",
+    screen_color: ColorSpec = "epaper",
+    header_color: ColorSpec = "yellow",
+    export: bool = False,
+) -> Compound:
+    """Create an MH-ET LIVE 1.54" (200x200) SPI E-Paper display module.
+
+    Follows KiCad breakout module conventions:
+    - Pin 1 (`VCC`) of the 1x8 male header is at `(X=0, Y=0, Z=0)` with `Z=0`
+      at the bottom of the header insulator (top of the carrier PCB).
+    - The 8 header pins (`VCC, GND, SDI, SCLK, CS, D/C, Reset, Busy`) sit
+      along the `-Y` edge (`19.0 mm` from `-X`, `2.0 mm` from `-Y`) and step
+      along `+X` at 2.54 mm pitch, with 5.7 mm mating posts extending downward
+      (`Z < 0`) and 3.0 mm solder tails passing upward through the
+      `55.1 x 39.3 x 1.6 mm` black PCB (`Z = 2.5 .. 4.1`).
+    - Four `3.0 mm` corner mounting holes sit at `49.1 x 33.3 mm` pitch, with
+      a chamfered FPC cutout notch along the `+X` edge.
+    - 1.54" e-paper panel (`37.3 x 31.8 x 1.18 mm` outline, `27.6 x 27.6 mm`
+      active area) rests on top of the PCB (`Z = 4.1 .. 5.28`), with an amber
+      FPC ribbon wrapping through the `+X` notch, bottom 8-pin JST connector,
+      and top/bottom silkscreen pin labels.
+
+    Args:
+        pcb_color: PCB solder-mask color (default: `"black"`).
+        screen_color: E-paper active area color (default: `"epaper"`).
+        header_color: Pin header plastic color (default: `"yellow"`).
+        export: When True, exports
+            `./stepModels/MH-ET-LIVE-1.54-EPaper-200x200.step`.
+
+    Returns:
+        A `Compound` containing the PCB, e-paper frame, screen, FPC ribbon,
+        1x8 male pin header, bottom JST connector, and silkscreen pin labels.
+    """
+    pcb_w = 55.1
+    pcb_l = 39.3
+    pcb_t = common.pcb_width_16
+    pitch = common.male_pin_pitch
+    ins_height = common.male_pin_insulation_height
+
+    # Pin 1 (VCC) of the 1x8 header along the -Y edge in local PCB coords (u, v)
+    pin_count = 8
+    pin0_u = 19.0
+    pin0_v = 2.0
+
+    pcb_x_min = -pin0_u
+    pcb_y_min = -pin0_v
+    pcb_center_x = pcb_x_min + pcb_w / 2
+    pcb_center_y = pcb_y_min + pcb_l / 2
+    z_top = ins_height + pcb_t
+
+    # 4 corner mounting holes (3.0 mm, 3.0 mm inset -> 49.1 x 33.3 mm pitch)
+    hole_inset = 3.0
+    hole_dia = 3.0
+    pin_hole_dia = common.female_solder_hole_diameter
+    hx = pcb_w / 2 - hole_inset
+    hy = pcb_l / 2 - hole_inset
+    holes: list[tuple[float, float, float]] = [
+        (-hx, -hy, hole_dia),
+        (-hx, hy, hole_dia),
+        (hx, -hy, hole_dia),
+        (hx, hy, hole_dia),
+    ]
+    for i in range(pin_count):
+        holes.append(
+            (pin0_u + i * pitch - pcb_w / 2, pin0_v - pcb_l / 2, pin_hole_dia)
+        )
+
+    base_board = module_pcb(
+        width=pcb_w,
+        length=pcb_l,
+        thickness=pcb_t,
+        color=pcb_color,
+        corner_radius=2.0,
+        holes=holes,
+        name="PCB",
+    ).moved(Location((pcb_center_x, pcb_center_y, ins_height)))
+
+    # Cut chamfered FPC notch along the +X edge between the corner mounting ears
+    x_max = pcb_x_min + pcb_w
+    notch_depth = 3.2
+    notch_outer_half = 11.0
+    notch_inner_half = 8.0
+    notch_pts = [
+        (x_max + 0.1, pcb_center_y - notch_outer_half),
+        (x_max - notch_depth, pcb_center_y - notch_inner_half),
+        (x_max - notch_depth, pcb_center_y + notch_inner_half),
+        (x_max + 0.1, pcb_center_y + notch_outer_half),
+    ]
+    with BuildPart() as board_builder:
+        insert(base_board)
+        with BuildSketch(Plane.XY.offset(ins_height - 0.1)):
+            Polygon(*notch_pts, align=None)
+        extrude(amount=pcb_t + 0.2, mode=Mode.SUBTRACT)
+
+    assert board_builder.part is not None
+    board = board_builder.part
+    board.color = base_board.color
+    board.label = "PCB"
+
+    # 1x8 male pin header along -Y edge (mating posts down, pins along +X)
+    header = male_pin_header(
+        pins=pin_count, rows=1, color=header_color
+    ).moved(Location((0, 0, ins_height), (180, 0, 0)))
+    header.label = "PinHeader"
+
+    # 1.54" e-paper panel outline (37.3 x 31.8 x 1.18 mm) & 27.6 x 27.6 mm screen
+    panel_w = 37.3
+    panel_l = 31.8
+    panel_h = 1.16
+    panel_x0 = pcb_x_min + 11.5
+    panel_y0 = pcb_y_min + 4.5
+
+    screen_w = 27.6
+    screen_l = 27.6
+    screen_recess = 0.05
+    screen_x0 = panel_x0 + 2.2
+    screen_y0 = panel_y0 + (panel_l - screen_l) / 2
+    screen_z0 = z_top + panel_h - screen_recess
+
+    with BuildPart() as frame_builder:
+        with Locations((panel_x0, panel_y0, z_top)):
+            Box(
+                panel_w,
+                panel_l,
+                panel_h,
+                align=(Align.MIN, Align.MIN, Align.MIN),
+            )
+        with Locations((screen_x0, screen_y0, screen_z0)):
+            Box(
+                screen_w,
+                screen_l,
+                screen_recess + 0.01,
+                align=(Align.MIN, Align.MIN, Align.MIN),
+                mode=Mode.SUBTRACT,
+            )
+
+    assert frame_builder.part is not None
+    frame = frame_builder.part
+    frame.color = WHITE_FRAME_COLOR
+    frame.label = "Frame"
+
+    screen_thickness = 0.07
+    with (
+        BuildPart() as screen_builder,
+        Locations((screen_x0, screen_y0, screen_z0)),
+    ):
+        Box(
+            screen_w,
+            screen_l,
+            screen_thickness,
+            align=(Align.MIN, Align.MIN, Align.MIN),
+        )
+
+    assert screen_builder.part is not None
+    screen = screen_builder.part
+    screen.color = _resolve_screen_color(screen_color)
+    screen.label = "Screen"
+
+    # Amber FPC ribbon wrapping from +X edge of panel through the notch to the back
+    fpc_t = 0.15
+    fpc_l = 12.5
+    fpc_x_start = panel_x0 + panel_w
+    fpc_x_end = x_max - notch_depth + 1.0
+    fpc_back_len = 6.0
+    with BuildPart() as fpc_builder:
+        with Locations((fpc_x_start, pcb_center_y, z_top)):
+            Box(
+                fpc_x_end - fpc_x_start,
+                fpc_l,
+                fpc_t,
+                align=(Align.MIN, Align.CENTER, Align.MIN),
+            )
+        with Locations((fpc_x_end - fpc_t, pcb_center_y, ins_height - fpc_t)):
+            Box(
+                fpc_t,
+                fpc_l,
+                pcb_t + 2 * fpc_t,
+                align=(Align.MIN, Align.CENTER, Align.MIN),
+            )
+        with Locations(
+            (fpc_x_end - fpc_back_len, pcb_center_y, ins_height - fpc_t)
+        ):
+            Box(
+                fpc_back_len,
+                fpc_l,
+                fpc_t,
+                align=(Align.MIN, Align.CENTER, Align.MIN),
+            )
+
+    assert fpc_builder.part is not None
+    fpc = fpc_builder.part
+    fpc.color = FPC_COLOR
+    fpc.label = "FPC"
+
+    # Bottom 8-pin white JST PH 2.0 SMT side-entry connector along the -X edge
+    jst_span = (pin_count - 1) * common.jst_ph_pitch  # 14.0 mm
+    jst_pin1_y = pcb_center_y - jst_span / 2
+    jst = (
+        jst_ph_connector(
+            pins=pin_count,
+            orientation="horizontal",
+            mount="smt",
+            color="white",
+        )
+        .moved(Location((0, 0, 0), (0, 0, -90)))
+        .moved(Location((pcb_x_min, jst_pin1_y, ins_height), (180, 0, 0)))
+    )
+    jst.label = "JST_PH_8Pin"
+
+    # Top and bottom white silkscreen pin labels (header + bottom JST PH)
+    header_labels = ("VCC", "GND", "SDI", "SCLK", "CS", "D/C", "Reset", "Busy")
+    jst_labels = ("Busy", "Reset", "D/C", "CS", "SCLK", "SDI", "GND", "VCC")
+    bottom_plane = Plane(
+        (0.0, 0.0, ins_height), x_dir=(1, 0, 0), z_dir=(0, 0, -1)
+    )
+    with BuildPart() as silk_builder:
+        with BuildSketch(Plane.XY.offset(z_top)):
+            for i, text_str in enumerate(header_labels):
+                with Locations((i * pitch, 1.5)):
+                    Text(
+                        text_str,
+                        font_size=0.62,
+                        align=(Align.CENTER, Align.CENTER),
+                    )
+        extrude(amount=0.05)
+
+        with BuildSketch(bottom_plane):
+            for i, text_str in enumerate(header_labels):
+                with Locations((i * pitch, -2.5)):
+                    Text(
+                        text_str,
+                        font_size=0.62,
+                        align=(Align.CENTER, Align.CENTER),
+                    )
+            for i, text_str in enumerate(jst_labels):
+                with Locations(
+                    (
+                        pcb_x_min + 10.2,
+                        -(jst_pin1_y + i * common.jst_ph_pitch),
+                    )
+                ):
+                    Text(
+                        text_str,
+                        font_size=0.9,
+                        align=(Align.MIN, Align.CENTER),
+                    )
+        extrude(amount=0.05)
+
+    assert silk_builder.part is not None
+    silkscreen = silk_builder.part
+    silkscreen.color = WHITE_FRAME_COLOR
+    silkscreen.label = "Silkscreen"
+
+    model_name = "MH-ET-LIVE-1.54-EPaper-200x200"
+    model = Compound(
+        children=[board, frame, screen, fpc, jst, header, silkscreen],
+        label=model_name,
+    )
+
+    if export:
+        STEP_MODELS_DIR.mkdir(parents=True, exist_ok=True)
+        export_step(model, str(STEP_MODELS_DIR / f"{model_name}.step"))
+
+    return model
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="Generate 3D STEP models for display modules."
@@ -1655,6 +1923,7 @@ if __name__ == "__main__":
             "st7789-170x320",
             "st7789-240x240",
             "st7789-240x280",
+            "mhet-live-epaper-154",
         ),
         help="Display module to generate.",
     )
@@ -1676,8 +1945,11 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--header-color",
-        default="black",
-        help="Pin header plastic color for displays with headers (default: black).",
+        default=None,
+        help=(
+            "Override pin header plastic color for displays with headers "
+            "(default: black, or yellow for mhet-live-epaper-154)."
+        ),
     )
     parser.add_argument(
         "--export",
@@ -1708,7 +1980,9 @@ if __name__ == "__main__":
             screen_color=(
                 args.screen_color if args.screen_color is not None else "blue"
             ),
-            header_color=args.header_color,
+            header_color=(
+                args.header_color if args.header_color is not None else "black"
+            ),
             export=args.export,
         )
     elif args.display == "st7735s-128x160-sd":
@@ -1717,7 +1991,9 @@ if __name__ == "__main__":
             screen_color=(
                 args.screen_color if args.screen_color is not None else "black"
             ),
-            header_color=args.header_color,
+            header_color=(
+                args.header_color if args.header_color is not None else "black"
+            ),
             export=args.export,
         )
     elif args.display == "st7735-128x160":
@@ -1726,7 +2002,9 @@ if __name__ == "__main__":
             screen_color=(
                 args.screen_color if args.screen_color is not None else "black"
             ),
-            header_color=args.header_color,
+            header_color=(
+                args.header_color if args.header_color is not None else "black"
+            ),
             export=args.export,
         )
     elif args.display == "st7789-170x320":
@@ -1735,7 +2013,9 @@ if __name__ == "__main__":
             screen_color=(
                 args.screen_color if args.screen_color is not None else "black"
             ),
-            header_color=args.header_color,
+            header_color=(
+                args.header_color if args.header_color is not None else "black"
+            ),
             export=args.export,
         )
     elif args.display == "st7789-240x240":
@@ -1744,7 +2024,9 @@ if __name__ == "__main__":
             screen_color=(
                 args.screen_color if args.screen_color is not None else "black"
             ),
-            header_color=args.header_color,
+            header_color=(
+                args.header_color if args.header_color is not None else "black"
+            ),
             export=args.export,
         )
     elif args.display == "st7789-240x280":
@@ -1753,6 +2035,21 @@ if __name__ == "__main__":
             screen_color=(
                 args.screen_color if args.screen_color is not None else "black"
             ),
-            header_color=args.header_color,
+            header_color=(
+                args.header_color if args.header_color is not None else "black"
+            ),
+            export=args.export,
+        )
+    elif args.display == "mhet-live-epaper-154":
+        mhet_live_epaper_154(
+            pcb_color=args.pcb_color if args.pcb_color is not None else "black",
+            screen_color=(
+                args.screen_color
+                if args.screen_color is not None
+                else "epaper"
+            ),
+            header_color=(
+                args.header_color if args.header_color is not None else "yellow"
+            ),
             export=args.export,
         )

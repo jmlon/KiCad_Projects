@@ -19,3 +19,15 @@ female_housing_height = 8.5
 female_housing_width = 2.54
 female_solder_tail_length = 3.0
 female_solder_hole_diameter = 1.0
+
+# JST PH 2.0 mm shrouded connectors
+jst_ph_pitch = 2.0
+jst_ph_pin_size = 0.5
+jst_ph_vertical_depth = 4.5
+jst_ph_vertical_height = 6.0
+jst_ph_horizontal_depth = 7.6
+jst_ph_horizontal_height = 4.8
+jst_ph_solder_tail_length = 3.4
+jst_ph_plug_length = 7.0
+jst_ph_plug_height = 4.2
+jst_ph_plug_nose_height = 3.4

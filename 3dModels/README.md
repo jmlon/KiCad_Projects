@@ -15,16 +15,18 @@ uv sync
 
 ## Components
 
-### Pin headers (`pinHeaders.py`)
+### Pin headers & JST PH connectors (`pinHeaders.py`)
 
-Vertical and right-angle (horizontal/angled) through-hole male pin headers, plus vertical female pin sockets (single-row and multi-row, 2.54 mm pitch).
+Vertical and right-angle (horizontal/angled) through-hole male pin headers, vertical female pin sockets (single-row and multi-row, 2.54 mm pitch), and JST PH 2.0 mm shrouded connectors (horizontal SMT/THT and vertical THT).
 
-- **Origin & alignment**: Pin 1 is centered at `(X=0, Y=0)` with `Z=0` at the PCB top surface (bottom of the plastic housing). Pins step along `+X` and additional rows step along `+Y`. For angled/horizontal male headers, the 90° bent mating posts extend along `+Y` while solder tails extend into `Z < 0`.
+- **Origin & alignment**: Pin 1 is centered at `(X=0, Y=0)` with `Z=0` at the PCB top surface (bottom of the plastic housing). Pins step along `+X` and additional rows step along `+Y`. For angled/horizontal male headers, the 90° bent mating posts extend along `+Y` while solder tails extend into `Z < 0`. For horizontal JST PH connectors, the mating opening is at `Y=0` facing `-Y` with the body extending along `+Y`.
 - **Exported files** (in `./stepModels/` when `--export` / `export=True` is set):
   - Vertical male: `PinHeader_{rows}x{pins:02d}_P2.54mm_Vertical[_<Color>].step`
   - Angled/horizontal male: `PinHeader_{rows}x{pins:02d}_P2.54mm_Horizontal[_<Color>].step`
   - Female: `PinSocket_{rows}x{pins:02d}_P2.54mm_Vertical[_<Color>].step`
-  - Default `black` omits the color suffix.
+  - JST PH 2.0 mm header: `JST_PH_1x{pins:02d}_P2.00mm_{Vertical|Horizontal[_SMT]}[_<Color>].step`
+  - JST PH 2.0 mm wire plug: `JST_PH_Plug_1x{pins:02d}_P2.00mm[_<Color>].step`
+  - Default `black` (or `white` for JST PH) omits the color suffix.
 
 #### CLI usage
 
@@ -40,14 +42,20 @@ uv run python pinHeaders.py 8 --type female --color red --export
 
 # 2x4 angled male pin header with custom hex color
 uv run python pinHeaders.py 4 --rows 2 --orientation horizontal --color "#1e90ff" --export
+
+# 8-pin white JST PH 2.0 mm horizontal SMT header, vertical THT header, or mating wire plug
+uv run python pinHeaders.py 8 --type jst-ph --export
+uv run python pinHeaders.py 8 --type jst-ph --orientation vertical --export
+uv run python pinHeaders.py 8 --type jst-ph-plug --export
 ```
 
 Options:
 - `pins`: Number of pins per row (required).
-- `--type {male,female}`: Header gender (default: `male`).
-- `--rows ROWS`: Number of rows (default: `1`).
-- `--orientation {vertical,horizontal,angled}`: Header orientation (default: `vertical`; `horizontal`/`angled` supported for male headers).
-- `--color COLOR`: Plastic housing color preset (`black`, `white`, `red`, `blue`, `green`, `yellow`, `orange`, `gray`), CSS color name, or `#RRGGBB` hex string (default: `black`).
+- `--type {male,female,jst-ph,jst-ph-plug}`: Connector type (default: `male`).
+- `--rows ROWS`: Number of rows (default: `1`; ignored for `jst-ph` / `jst-ph-plug`).
+- `--orientation {vertical,horizontal,angled}`: Connector orientation (default: `vertical` for pin headers, `horizontal` for `jst-ph`).
+- `--mount {smt,tht}`: Mounting style for `jst-ph` (default: `smt` for horizontal, `tht` for vertical).
+- `--color COLOR`: Plastic housing color preset (`black`, `white`, `red`, `blue`, `green`, `yellow`, `orange`, `gray`), CSS color name, or `#RRGGBB` hex string (default: `black` for pin headers, `white` for JST PH).
 - `--export`: Export the model as a `.step` file to `./stepModels/`.
 
 #### Python API
@@ -56,6 +64,8 @@ Options:
 from pinHeaders import (
     angled_male_pin_header,
     female_pin_header,
+    jst_ph_connector,
+    jst_ph_plug,
     male_pin_header,
     pin_header,
 )
@@ -63,6 +73,8 @@ from pinHeaders import (
 male_pin_header(8, export=True)
 angled_male_pin_header(6, export=True)
 female_pin_header(8, color="red", export=True)
+jst_ph_connector(8, orientation="horizontal", mount="smt", export=True)
+jst_ph_plug(8, export=True)
 pin_header(4, header_type="male", rows=2, orientation="angled", color="#1e90ff", export=True)
 ```
 
@@ -209,12 +221,13 @@ Includes:
 - `st7789_170x320` (`SPI-ST7789-1.9-TFT-170x320`: `62.0 × 29.0 × 1.6 mm` blue PCB with rounded corners, four `2.5 mm` mounting holes at `57 × 24 mm` pitch, FPC ribbon slot, 1×8 male pin header along the `-X` edge with Pin 1 (`GND`) at `(0, 0, 0)` and top silkscreen labels `GND, VCC, SCL, SDA, RES, DC, CS, BLK`, plus `49.72 × 25.80 × 1.43 mm` IPS TFT panel with `42.72 × 22.70 mm` active area).
 - `st7789_240x240` (`SPI-ST7789-1.54-TFT-240x240`: `43.0 × 31.0 × 1.6 mm` blue PCB with four `3.0 mm` mounting holes at `38 × 26 mm` pitch, 1×8 male pin header along the `-X` edge with Pin 1 (`GND`) at `(0, 0, 0)` and top/bottom silkscreen labels `GND, VCC, SCL, SDA, RST, DC, CS, BL`, plus `33.72 × 30.60 × 1.90 mm` square IPS TFT panel with `27.72 × 27.72 mm` active area).
 - `st7789_240x280` (`SPI-ST7789-1.69-TFT-240x280`: `48.0 × 31.0 × 1.6 mm` blue PCB with four `3.0 mm` mounting holes at `43 × 26 mm` pitch, `+X` FPC notch, 1×8 male pin header along the `-X` edge with Pin 1 (`GND`) at `(0, 0, 0)` and top/bottom silkscreen labels `GND..BLK` / `BLK..GND`, plus `37.43 × 30.07 × 1.56 mm` rounded-corner IPS TFT panel with `32.63 × 27.97 mm` active area).
+- `mhet_live_epaper_154` (`MH-ET-LIVE-1.54-EPaper-200x200`: `55.1 × 39.3 × 1.6 mm` black PCB with four `3.0 mm` mounting holes at `49.1 × 33.3 mm` pitch, chamfered `+X` FPC notch, 1×8 male pin header along the `-Y` edge with Pin 1 (`VCC`) at `(0, 0, 0)` and top/bottom silkscreen labels `VCC, GND, SDI, SCLK, CS, D/C, Reset, Busy`, bottom 8-pin JST connector, plus `37.3 × 31.8 × 1.18 mm` 1.54" e-paper panel with `27.6 × 27.6 mm` active area).
 
 ```sh
 # Generate LCD1602 (default green PCB, blue screen)
 uv run python displays.py lcd1602 --export
 
-# Generate LCD2004, LCD12864, or SPI TFT displays
+# Generate LCD2004, LCD12864, SPI TFT, or E-Paper displays
 uv run python displays.py lcd2004 --export
 uv run python displays.py lcd12864 --export
 uv run python displays.py st7735s-128x160-sd --export
@@ -222,6 +235,7 @@ uv run python displays.py st7735-128x160 --export
 uv run python displays.py st7789-170x320 --export
 uv run python displays.py st7789-240x240 --export
 uv run python displays.py st7789-240x280 --export
+uv run python displays.py mhet-live-epaper-154 --export
 
 # Yellow-green backlit LCD1602
 uv run python displays.py lcd1602 --screen-color yellow-green --export
@@ -232,6 +246,7 @@ from displays import (
     lcd1602,
     lcd2004,
     lcd12864,
+    mhet_live_epaper_154,
     st7735_128x160,
     st7735s_128x160_sd,
     st7789_170x320,
@@ -247,6 +262,7 @@ st7735_128x160(export=True)
 st7789_170x320(export=True)
 st7789_240x240(export=True)
 st7789_240x280(export=True)
+mhet_live_epaper_154(export=True)
 ```
 
 ## STEP viewer (`stepViewer.py`)
