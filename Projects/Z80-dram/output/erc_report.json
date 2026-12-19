@@ -1,0 +1,208 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T18:14:40",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/bd9e591d-7b79-4a34-a17d-5f7328069997",
+            "violations": [
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 11 [C, Input, Clock]",
+                            "pos": {
+                                "x": 1.27,
+                                "y": 0.5207
+                            },
+                            "uuid": "1e314a46-2323-40cc-a500-0aa4080aa160"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Unconnected wire to bus entry",
+                    "items": [
+                        {
+                            "description": "Bus to wire entry",
+                            "pos": {
+                                "x": 0.7366,
+                                "y": 0.762
+                            },
+                            "uuid": "75020063-f614-4121-a44e-69f9af0df82f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL.~{IORW}'",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 0.8255
+                            },
+                            "uuid": "af20308f-590e-4194-ab8e-c41824fe6d80"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'CTRL.~{RFSH}'",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 0.9271
+                            },
+                            "uuid": "34902442-c721-4813-8617-303d56413090"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'D1'",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 1.1303
+                            },
+                            "uuid": "ab4c521a-cfb5-446c-b297-073f66fa77bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'D2'",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 1.1557
+                            },
+                            "uuid": "d2bfa277-30fd-4c6b-a771-e1fc5050c18a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'D3'",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 1.1811
+                            },
+                            "uuid": "32080141-8b1b-4863-b1cb-a5c6acf043a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'D4'",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 1.2065
+                            },
+                            "uuid": "37195535-4b79-4a43-b3f4-ad8580bbbf99"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'D5'",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 1.2319
+                            },
+                            "uuid": "893cac67-b9ac-4e17-b289-248ff1005811"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'D6'",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 1.2573
+                            },
+                            "uuid": "16fc8c26-7406-4ed4-b5dc-a962f7b9e2df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'D7'",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 1.2827
+                            },
+                            "uuid": "d4b99628-2227-4df3-b629-d9c923d01ea8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/Z80/",
+            "uuid_path": "/bd9e591d-7b79-4a34-a17d-5f7328069997/0b42571a-52ec-4ad8-bd65-6ff4a68a9208",
+            "violations": []
+        }
+    ],
+    "source": "Z80-dram.kicad_sch"
+}
