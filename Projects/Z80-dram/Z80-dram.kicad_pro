@@ -686,14 +686,9 @@
         "filename": "pld.kicad_sch",
         "name": "PLD",
         "uuid": "b21e8ada-d507-4b8a-a834-a4f86e00c30c"
-      },
-      {
-        "filename": "z80.kicad_sch",
-        "name": "Z80",
-        "uuid": "54d34618-9c4f-42fe-92b8-8b023df7bb15"
       }
     ],
-    "used_designators": "U1-14,D1-2,#PWR1-25,#FLG1-2,R1-21,Y1,C2,C4,SW1-2",
+    "used_designators": "U1-14,D1-2,#PWR1-25,R1-21,#FLG1-2,Y1,#PWR04a1,C2,C4,SW1-2,#PWR04b1,#PWR05a1,#PWR05b1",
     "variants": []
   },
   "sheets": [
@@ -704,10 +699,6 @@
     [
       "b21e8ada-d507-4b8a-a834-a4f86e00c30c",
       "PLD"
-    ],
-    [
-      "54d34618-9c4f-42fe-92b8-8b023df7bb15",
-      "Z80"
     ],
     [
       "0b42571a-52ec-4ad8-bd65-6ff4a68a9208",

@@ -5877,7 +5877,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b8d15fb-7b0b-465b-9611-10e8e238a3ff")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR05b01"
 			(at 134.62 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5937,7 +5937,7 @@
 		(instances
 			(project "Z80-dram"
 				(path "/bd9e591d-7b79-4a34-a17d-5f7328069997"
-					(reference "#PWR05")
+					(reference "#PWR05b01")
 					(unit 1)
 				)
 			)
@@ -6157,7 +6157,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10ae9188-724a-4d77-8f6b-d0b7a5650047")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR05a01"
 			(at 88.9 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6217,7 +6217,7 @@
 		(instances
 			(project "Z80-dram"
 				(path "/bd9e591d-7b79-4a34-a17d-5f7328069997"
-					(reference "#PWR05")
+					(reference "#PWR05a01")
 					(unit 1)
 				)
 			)
@@ -6743,7 +6743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3640a5ce-2282-4749-b849-dc2abf629ca8")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR04b01"
 			(at 116.84 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6803,7 +6803,7 @@
 		(instances
 			(project "Z80-dram"
 				(path "/bd9e591d-7b79-4a34-a17d-5f7328069997"
-					(reference "#PWR04")
+					(reference "#PWR04b01")
 					(unit 1)
 				)
 			)
@@ -7217,7 +7217,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44f67ac7-3a48-40cc-9b05-cf0195f04548")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR04a01"
 			(at 116.84 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7277,7 +7277,7 @@
 		(instances
 			(project "Z80-dram"
 				(path "/bd9e591d-7b79-4a34-a17d-5f7328069997"
-					(reference "#PWR04")
+					(reference "#PWR04a01")
 					(unit 1)
 				)
 			)
