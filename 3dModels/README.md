@@ -92,8 +92,11 @@ Composes a rectangular PCB from `pcb.py` with 1 or 2 parallel male pin headers f
 
 Includes:
 - `bmp180` (`10.3 × 13.0 × 1.6 mm` PCB + 4-pin header on the short edge, default `purple` PCB).
-- `ftdi` (FTDI FT232RL USB-to-TTL serial breakout: `18.20 × 36.00 × 1.6 mm` default `red` PCB, 1×6 right-angle male pin header with `GND`, `CTS`, `VCC`, `TXD`, `RXD`, `DTR` silkscreen labels, 3.3V/5V voltage jumper, FT232RL IC, 2×9 side breakout holes, and selectable USB receptacle: `mini` [default], `micro`, or `usb-c`).
+- `ftdi` (FTDI FT232RL USB-to-TTL serial breakout: `19.0 × 36.4 × 1.6 mm` default `red` PCB, 1×6 right-angle male pin header with `DTR`, `RX`, `TX`, `Vcc`, `CTS`, `GND` silkscreen labels, 3.3V/5V voltage jumper, FT232RL IC, 2×9 side breakout holes, and selectable USB receptacle: `mini` [default], `micro`, or `usb-c`).
 - `max98357a` (MAX98357A I2S 3W mono amplifier: `17.7 × 18.9 × 1.6 mm` rounded-corner default `purple` PCB, 1×7 default `yellow` male header with `LRC`, `BCLK`, `DIN`, `GAIN`, `SD`, `GND`, `Vin` silkscreen labels, corner mounting holes, speaker output holes, and QFN-16 IC).
+- `sd_card_reader` (SPI SD card reader breakout: `46.0 × 29.5 × 1.6 mm` default `blue` PCB with two left-corner mounting holes, top-mounted 2×8 vertical male header with `GND`, `+3.3`, `+5`, `CS`, `MOSI`, `SCK`, `MISO`, `GND` silkscreen labels, `AMS1117-3.3` regulator, `C1`–`C4` capacitors, `R1`–`R4` pull-up resistors, and full-size top-mounted SMT SD card socket).
+- `micro_sd_card_reader` (SPI Micro-SD card reader breakout: `24.3 × 42.1 × 1.6 mm` rounded default `blue` PCB with four `Ø2.2 mm` corner mounting holes, 1×6 right-angle male header with `CS`, `SCK`, `MOSI`, `MISO`, `VCC`, `GND` silkscreen labels, `74LVC125A` level shifter, `AMS1117-3.3` regulator, `C1`–`C4`/`R1`–`R4` passives, and push-push Micro-SD card socket).
+- `mini_micro_sd_card_reader` (compact 3.3V SPI Micro-SD/TF card reader breakout: `18.4 × 18.1 × 1.6 mm` default `blue` PCB with two `Ø2.4 mm` side mounting holes, 1×6 vertical male header with `GND`, `MISO`, `CLK`, `MOSI`, `CS`, `3V3` silkscreen labels, four 10 kΩ pull-up resistors, `C1`/`C2` capacitors, and compact push-push Micro-SD card socket).
 
 ```sh
 # Generate BMP180 (default purple PCB, black header)
@@ -109,12 +112,29 @@ uv run python iotModules.py ftdi --usb usb-c --export
 # Generate MAX98357A I2S amp (default purple PCB, yellow 7-pin header)
 uv run python iotModules.py max98357a --export
 
+# Generate SPI SD card reader module (default blue PCB, black 2x8 header)
+uv run python iotModules.py sd-card-reader --export
+
+# Generate SPI Micro-SD card reader module (default blue PCB, black 1x6 angled header)
+uv run python iotModules.py micro-sd-card-reader --export
+
+# Generate compact 3.3V Micro-SD card reader module (default blue PCB, black 1x6 vertical header)
+uv run python iotModules.py mini-micro-sd-card-reader --export
+
 # Override PCB or header color
 uv run python iotModules.py bmp180 --pcb-color green --header-color yellow --export
 ```
 
 ```python
-from iotModules import bmp180, ftdi, iot_module, max98357a
+from iotModules import (
+    bmp180,
+    ftdi,
+    iot_module,
+    max98357a,
+    micro_sd_card_reader,
+    mini_micro_sd_card_reader,
+    sd_card_reader,
+)
 
 bmp180(export=True)
 bmp180(pcb_color="green", export=True)
@@ -122,6 +142,9 @@ ftdi(export=True)
 ftdi(usb_connector="micro", export=True)
 ftdi(usb_connector="usb-c", export=True)
 max98357a(export=True)
+sd_card_reader(export=True)
+micro_sd_card_reader(export=True)
+mini_micro_sd_card_reader(export=True)
 iot_module("CustomDualRow", pcb_width=20.32, pcb_length=18.0, pins_per_row=7, header_rows=2, export=True)
 ```
 
@@ -154,7 +177,7 @@ Dual-row IoT microcontroller boards composed from `pcb.py`, `pinHeaders.py`, and
 
 Includes:
 - `esp32_c3` (ESP32-C3 SuperMini: `22.8 × 18.0 × 1.6 mm` PCB, two 1×8 male headers at `15.10 mm` row spacing with white silkscreen pin labels, and a USB-C receptacle overhanging `1.4 mm` on the `-X` edge).
-- `esp32_s3` (ESP32-S3 DevKit: `57.5 × 28.6 × 1.6 mm` PCB, two 1×22 male headers at `25.80 mm` row spacing with white silkscreen pin labels, dual USB-C receptacles on the `-X` edge, and the RF module with antenna overhang, metallic shield, and `"ESP32-S3"` label).
+- `esp32_s3` (ESP32-S3 DevKit: `57.5 × 28.6 × 1.6 mm` PCB, two 1×22 male headers at `25.40 mm` / 1 in row spacing with white silkscreen pin labels, dual USB-C receptacles on the `-X` edge, and the RF module with antenna overhang, metallic shield, and `"ESP32-S3"` label).
 - `esp32_devkit_v1_30_pin` (ESP32 DevKit V1 30-pin: `51.4 × 28.5 × 1.6 mm` rounded default `black` PCB with four corner mounting holes, two 1×15 male headers at `25.4 mm` / 1 in row spacing with white silkscreen pin labels, USB-C receptacle flanked by `EN` and `BOOT` buttons, `AMS1117`, `CP2102`, power/GPIO2 LEDs, and the `ESP-WROOM-32` RF module).
 - `esp32_devkitc_38_pin` (ESP32-DevKitC 38-pin: `54.7 × 28.5 × 1.6 mm` rounded default `black` PCB, two 1×19 male headers at `25.4 mm` / 1 in row spacing with white silkscreen pin labels, USB-C receptacle flanked by `RST` and `BOOT` buttons, `AMS1117`, `CP2102`, power LED, and the `ESP-WROOM-32D` RF module).
 - `esp8266` (ESP8266 NodeMCU: `48.6 × 25.5 × 1.6 mm` PCB, two 1×15 male headers at `22.70 mm` row spacing, and a Micro-USB Type-B receptacle flush with the `-X` edge).

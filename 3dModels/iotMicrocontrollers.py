@@ -300,15 +300,15 @@ def esp32_s3(
     """Create an ESP32-S3 DevKit-style microcontroller board 3D model.
 
     Composed of a `57.5 x 28.6 x 1.6 mm` PCB, two parallel 1x22 male pin
-    headers (2.54 mm pitch, 25.80 mm row spacing), white silkscreen short pin
-    labels along both rows, dual USB-C receptacles on the `-X` edge, and the
-    ESP32-S3 RF module (antenna substrate overhanging 7.0 mm past `+X`,
+    headers (2.54 mm pitch, 25.40 mm / 1 in row spacing), white silkscreen
+    short pin labels along both rows, dual USB-C receptacles on the `-X` edge,
+    and the ESP32-S3 RF module (antenna substrate overhanging 7.0 mm past `+X`,
     metallic shield can, and embossed `"ESP32-S3"` label).
 
     Coordinate convention (KiCad standard):
     - Pin 1 of Row 1 (`G`) is at `(X=0, Y=0, Z=0)`; pins step along `+X`
       (`G`, `G`, `19`, `20`, ..., `TX`, `G`).
-    - Row 2 sits at `Y = 25.80 mm` (`G`, `5V`, `14`, `13`, ..., `3V3`, `3V3`).
+    - Row 2 sits at `Y = 25.40 mm` (`G`, `5V`, `14`, `13`, ..., `3V3`, `3V3`).
     - Dual USB-C receptacles face `-X` and the RF module sits at `+X`.
 
     Args:
@@ -324,10 +324,9 @@ def esp32_s3(
     pcb_thickness = common.pcb_width_16
     pitch = common.male_pin_pitch
     pin_count = 22
+    row_spacing = 25.4  # 1.0 in (1000 mil)
     support_x = 0.85
-    support_y = 0.15
     support_w = 55.8
-    support_h = 2.5
 
     antenna_x = 25.2
     antenna_y = 18.0
@@ -339,8 +338,7 @@ def esp32_s3(
     module_z = 2.5
 
     pin1_x_offset = support_x + (support_w - (pin_count - 1) * pitch) / 2
-    pin1_y_offset = support_y + support_h / 2
-    row_spacing = pcb_y - 2 * pin1_y_offset
+    pin1_y_offset = (pcb_y - row_spacing) / 2  # 1.60 mm
 
     pcb_x_min = -pin1_x_offset
     pcb_y_min = -pin1_y_offset
@@ -357,18 +355,18 @@ def esp32_s3(
     pin_labels_row1 = _build_row_pin_labels(
         labels=row1_labels,
         pitch=pitch,
-        y_pos=1.15,
+        y_pos=1.05,
         z_top=z_top,
         group_label="PinLabels_Row1",
-        font_size=0.85,
+        font_size=0.78,
     )
     pin_labels_row2 = _build_row_pin_labels(
         labels=row2_labels,
         pitch=pitch,
-        y_pos=row_spacing - 1.15,
+        y_pos=row_spacing - 1.05,
         z_top=z_top,
         group_label="PinLabels_Row2",
-        font_size=0.85,
+        font_size=0.78,
     )
 
     # RF module antenna substrate (black)

@@ -28,3 +28,4 @@ _autosave-*
 
 # MCP visual diff cache (if not needed in repo)
 .kicad-mcp/
+gerbers
